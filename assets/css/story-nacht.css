@@ -55,6 +55,7 @@ figcaption{margin-top:12px;font-family:var(--mono);font-size:14px;line-height:1.
 .duo{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start;max-width:var(--media);margin:clamp(32px,4vw,56px) 0}
 .duo figure{margin:0;flex:1 1 0;min-width:200px}
 figure.hoch{max-width:540px}
+@media(max-width:541px){.duo figure{flex:1 1 100%!important}figure.hoch{width:calc(100% + 2*var(--pad));max-width:none;margin-left:calc(-1*var(--pad))}figure.hoch figcaption{padding:0 var(--pad)}.duo figure.hoch{flex:0 0 calc(100% + 2*var(--pad))!important}}
 .bleed{max-width:none;width:100vw;margin-left:calc(50% - 50vw)}
 .bleed figcaption{max-width:var(--container);margin:12px auto 0;padding:0 var(--pad)}
 
