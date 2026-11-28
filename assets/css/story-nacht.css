@@ -1,4 +1,4 @@
-/* Story-Design "Nachtbelichtung", Stand 2026-11-27. Regeln und Parameter: DESIGN-NACHTBELICHTUNG.md */
+/* Story-Design "Nachtbelichtung", Stand 2026-11-28. Regeln und Parameter: claude/design-nachtbelichtung.md (im Claude-Projekt, nicht im Repo) */
 :root{
   --night:#0B0D12;--night-2:#11141B;--paper:#ECE7DC;--paper-dim:#9C9890;
   --neon:#FF5C8A;--brass:#C9A96A;--line:rgba(236,231,220,.12);
@@ -39,7 +39,7 @@ nav.top .back{display:inline-block;padding:12px 0;font-family:var(--mono);font-s
 .hero h1 .place{display:block;font-family:var(--display);font-weight:800;font-size:clamp(36px,var(--h1,10vw),140px);line-height:.88;letter-spacing:-.025em}
 .hero h1 .claim{display:block;margin-top:18px;font-size:clamp(22px,2.4vw,34px);line-height:1.2;font-weight:500}
 .exif{margin-top:22px;font-family:var(--mono);font-size:14px;line-height:1.6;color:var(--brass)}
-.exif .nb{white-space:nowrap}
+.nb{white-space:nowrap}
 
 /* Story-Spalte: drei Breiten (Text, Medien, randlos) */
 .story{max-width:var(--container);margin:0 auto;padding:clamp(48px,6vw,88px) var(--pad) 0}
@@ -54,7 +54,7 @@ figure{margin:clamp(32px,4vw,56px) 0;max-width:var(--media)}
 figcaption{margin-top:12px;font-family:var(--mono);font-size:14px;line-height:1.5;color:var(--brass)}
 .duo{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start;max-width:var(--media);margin:clamp(32px,4vw,56px) 0}
 .duo figure{margin:0;flex:1 1 0;min-width:200px}
-figure.hoch{max-width:540px}
+figure.hoch{max-width:540px}figure.quadrat{max-width:640px}
 @media(max-width:541px){.duo figure{flex:1 1 100%!important}figure.hoch{width:calc(100% + 2*var(--pad));max-width:none;margin-left:calc(-1*var(--pad))}figure.hoch figcaption{padding:0 var(--pad)}.duo figure.hoch{flex:0 0 calc(100% + 2*var(--pad))!important}}
 .bleed{max-width:none;width:100vw;margin-left:calc(50% - 50vw)}
 .bleed figcaption{max-width:var(--container);margin:12px auto 0;padding:0 var(--pad)}
