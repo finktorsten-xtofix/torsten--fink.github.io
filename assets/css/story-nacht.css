@@ -64,6 +64,16 @@ figure.hoch{max-width:540px}figure.quadrat{max-width:640px}
 .tool-links a{display:inline-block;padding:10px 0}
 .topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .topics span{font-family:var(--mono);font-size:13px;color:var(--paper-dim);border:1px solid var(--line);padding:6px 12px}
+/* Kasten „Kurz beantwortet“ und FAQ (29.11.2026, Passau; nutzt auch Herzogenaurach) */
+.story > .facts,.story > .faq{max-width:var(--measure)}
+.facts{margin:40px 0 8px;padding:24px 0 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts .kicker{font-family:var(--mono);font-size:14px;color:var(--paper-dim);margin:0 0 10px}
+.story .facts h2,.story .faq h2{margin-top:0}
+.facts h2{margin-bottom:14px}
+.facts ul{margin:12px 0 14px;padding-left:1.1em}
+.facts li{margin-bottom:.4em}
+.faq{margin-top:clamp(64px,8vw,112px)}
+.faq h3{font-size:19px;line-height:1.35;font-weight:500;margin:1.6em 0 .3em}
 .sources{margin-top:40px;padding-top:32px;border-top:1px solid var(--line)}
 .sources .kicker{font-size:18px;font-weight:500;color:var(--paper);margin-bottom:12px}
 .sources > p{max-width:var(--measure);font-size:15px;color:var(--paper-dim)}
