@@ -24,6 +24,7 @@
 - [Golf-Physik: Flugbahn-Rechner mit Smash Factor und Spin-Loft](https://torsten-fink.de/tools/golf-physik.html): Flugbahn eines Drives aus Schlägerkopfgeschwindigkeit (km/h, mph in Klammern), Smash Factor, Abflugwinkel und Backspin. Modell mit Luftwiderstand und Magnus-Auftrieb, geeicht an TrackMan-Messwerten (Abweichung der Carry-Weite höchstens 2,1 Prozent über 13 Messreihen). Erklärt Smash Factor, Spin-Loft, Magnus-Effekt und Spinachse mit Quellen. Rechnet nur im Browser.
 
 ## Tools
+- [Meine Karte: Länderkarte zum Ausmalen](https://torsten-fink.de/tools/meine-karte.html): Weltkarte im Browser, bereiste Länder antippen oder suchen (alle ISO-3166-Länder und -Gebiete plus Kosovo, deutsche Namen), Anzahl sehen, Karte als PNG (1080 × 1080) herunterladen. Speicherung nur im Browser (localStorage), keine Anmeldung.
 - [Reisekarte](https://torsten-fink.de/tools/reisekarte.html): Alle Reisegeschichten auf einer Karte von Bayern bis Japan. Jeder Punkt sitzt am Standort des Titelbilds der Geschichte (Koordinaten wie in der Kopfzeile der Story). Fertige Grafik ohne Kartendienst, lädt nichts nach, speichert nichts.
 - [Jetlag-Rechner](https://torsten-fink.de/tools/jetlag-rechner.html): Zeitzonen-Unterschied berechnen, Tag-für-Tag-Anpassungsplan für die innere Uhr. Keine Anmeldung, keine Serverkomponente.
 
