@@ -102,7 +102,8 @@
         {"@type":"ListItem","position":3,"item":{"@type":"WebApplication","name":"Stableford-Rechner","url":"https://torsten-fink.de/tools/stableford-rechner.html","applicationCategory":"SportsApplication","operatingSystem":"Browser","description":"Vorgabeschläge pro Loch nach Stroke Index, Netto- und Bruttopunkte nach WHS.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://torsten-fink.de/#person"}}},
         {"@type":"ListItem","position":4,"item":{"@type":"WebApplication","name":"Golf-Physik: Flugbahn-Rechner mit Smash Factor und Spin-Loft","url":"https://torsten-fink.de/tools/golf-physik.html","applicationCategory":"SportsApplication","operatingSystem":"Browser","description":"Flugbahn eines Drives aus Schlägerkopfgeschwindigkeit, Smash Factor, Abflugwinkel und Backspin, geeicht an TrackMan-Daten.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://torsten-fink.de/#person"}}},
         {"@type":"ListItem","position":5,"item":{"@type":"WebApplication","name":"Jetlag-Rechner","url":"https://torsten-fink.de/tools/jetlag-rechner.html","applicationCategory":"TravelApplication","operatingSystem":"Browser","description":"Zeitverschiebung berechnen und die innere Uhr Tag für Tag auf das Reiseziel umstellen.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://torsten-fink.de/#person"}}},
-        {"@type":"ListItem","position":6,"item":{"@type":"WebApplication","name":"Reisekarte","url":"https://torsten-fink.de/tools/reisekarte.html","applicationCategory":"TravelApplication","operatingSystem":"Browser","description":"Alle Reisegeschichten auf einer Karte, jeder Punkt am Standort des Titelbilds.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}}
+        {"@type":"ListItem","position":6,"item":{"@type":"WebApplication","name":"Reisekarte","url":"https://torsten-fink.de/tools/reisekarte.html","applicationCategory":"TravelApplication","operatingSystem":"Browser","description":"Alle Reisegeschichten auf einer Karte, jeder Punkt am Standort des Titelbilds.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}},
+        {"@type":"ListItem","position":7,"item":{"@type":"WebApplication","name":"Meine Karte: Länderkarte zum Ausmalen","url":"https://torsten-fink.de/tools/meine-karte.html","applicationCategory":"TravelApplication","operatingSystem":"Browser","description":"Bereiste Länder auf der Weltkarte markieren und als Bild speichern, Speicherung nur im Browser.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}}
       ]
     }
   ]
@@ -327,6 +328,7 @@ blockquote footer{font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;te
 .karte{border-bottom:1px solid var(--line)}
 .karte-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);align-items:center}
 .karte-lede{color:var(--paper-dim);max-width:46ch;margin:-6px 0 30px}
+.karte-cta{display:flex;flex-wrap:wrap;gap:14px}
 .karte-bild{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .3s}
 .karte-bild img{width:100%;height:auto;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .karte-bild:hover{border-color:rgba(255,92,138,.4)}
@@ -450,7 +452,7 @@ footer{border-top:1px solid var(--line);padding:60px clamp(20px,6vw,80px) 44px;b
       <p class="kicker">Reisekarte</p>
       <h2>Wo die Geschichten spielen</h2>
       <p class="karte-lede">Von Passau bis Kamakura. Jeder Punkt sitzt dort, wo das Titelbild einer Geschichte entstanden ist, ein Tipp darauf führt direkt hin.</p>
-      <a class="btn pink" href="tools/reisekarte.html">Karte öffnen</a>
+      <div class="karte-cta"><a class="btn pink" href="tools/reisekarte.html">Karte öffnen</a><a class="btn" href="tools/meine-karte.html">Eigene Karte ausmalen</a></div>
     </div>
     <a class="karte-bild reveal" href="tools/reisekarte.html" aria-label="Reisekarte öffnen"><picture><source type="image/webp" srcset="assets/images/tools/tool-reisekarte.webp"><img src="assets/images/tools/tool-reisekarte.jpg" width="1200" height="675" alt="Illustration: Landkarte von Europa bis Japan, leuchtende goldene Punkte in Bayern, im Tessin, in der Türkei, in Hongkong, Japan und Singapur" loading="lazy"></picture></a>
   </div>
