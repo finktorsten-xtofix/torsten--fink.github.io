@@ -103,7 +103,8 @@
         {"@type":"ListItem","position":4,"item":{"@type":"WebApplication","name":"Golf-Physik: Flugbahn-Rechner mit Smash Factor und Spin-Loft","url":"https://torsten-fink.de/tools/golf-physik.html","applicationCategory":"SportsApplication","operatingSystem":"Browser","description":"Flugbahn eines Drives aus Schlägerkopfgeschwindigkeit, Smash Factor, Abflugwinkel und Backspin, geeicht an TrackMan-Daten.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://torsten-fink.de/#person"}}},
         {"@type":"ListItem","position":5,"item":{"@type":"WebApplication","name":"Jetlag-Rechner","url":"https://torsten-fink.de/tools/jetlag-rechner.html","applicationCategory":"TravelApplication","operatingSystem":"Browser","description":"Zeitverschiebung berechnen und die innere Uhr Tag für Tag auf das Reiseziel umstellen.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://torsten-fink.de/#person"}}},
         {"@type":"ListItem","position":6,"item":{"@type":"WebApplication","name":"Reisekarte","url":"https://torsten-fink.de/tools/reisekarte.html","applicationCategory":"TravelApplication","operatingSystem":"Browser","description":"Alle Reisegeschichten auf einer Karte, jeder Punkt am Standort des Titelbilds.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}},
-        {"@type":"ListItem","position":7,"item":{"@type":"WebApplication","name":"Meine Karte: Länderkarte zum Ausmalen","url":"https://torsten-fink.de/tools/meine-karte.html","applicationCategory":"TravelApplication","operatingSystem":"Browser","description":"Bereiste Länder auf der Weltkarte markieren und als Bild speichern, Speicherung nur im Browser.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}}
+        {"@type":"ListItem","position":7,"item":{"@type":"WebApplication","name":"Meine Karte: Länderkarte zum Ausmalen","url":"https://torsten-fink.de/tools/meine-karte.html","applicationCategory":"TravelApplication","operatingSystem":"Browser","description":"Bereiste Länder auf der Weltkarte markieren und als Bild speichern, Speicherung nur im Browser.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}},
+        {"@type":"ListItem","position":8,"item":{"@type":"WebApplication","name":"Mein Bag: Schlägerdistanzen eintragen und Lücken finden","url":"https://torsten-fink.de/tools/schlaegerdistanzen.html","applicationCategory":"SportsApplication","operatingSystem":"Browser","description":"Carry-Weite je Schläger eintragen, Lücken und Doppelungen im Bag sehen, Vergleich mit Durchschnittswerten nach Handicap.","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}}
       ]
     }
   ]
@@ -176,7 +177,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--neon);outline-offse
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;
   padding:120px clamp(20px,6vw,80px) 80px}
 .hero-bg{position:absolute;inset:0;z-index:0}
-.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.34;transform:scale(1.08);animation:slowzoom 24s ease-out forwards}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.44;transform:scale(1.08);animation:slowzoom 24s ease-out forwards}
 @keyframes slowzoom{to{transform:scale(1)}}
 .hero-bg::after{content:"";position:absolute;inset:0;background:
   radial-gradient(ellipse at 70% 20%,rgba(255,92,138,.14),transparent 55%),
@@ -452,7 +453,7 @@ footer{border-top:1px solid var(--line);padding:60px clamp(20px,6vw,80px) 44px;b
       <p class="kicker">Reisekarte</p>
       <h2>Orte der Geschichten</h2>
       <p class="karte-lede">Von Passau bis Kamakura. Jeder Punkt sitzt dort, wo das Titelbild einer Geschichte entstanden ist, ein Tipp darauf führt direkt hin.</p>
-      <div class="karte-cta"><a class="btn pink" href="tools/reisekarte.html">Karte öffnen</a><a class="btn" href="tools/meine-karte.html">Eigene Karte ausmalen</a></div>
+      <div class="karte-cta"><a class="btn pink" href="tools/reisekarte.html">Karte öffnen</a><a class="btn" href="tools/meine-karte.html">Deine eigene Karte erstellen</a></div>
     </div>
     <a class="karte-bild reveal" href="tools/reisekarte.html" aria-label="Reisekarte öffnen"><picture><source type="image/webp" srcset="assets/images/tools/tool-reisekarte.webp"><img src="assets/images/tools/tool-reisekarte.jpg" width="1200" height="675" alt="Illustration: Landkarte von Europa bis Japan, leuchtende goldene Punkte in Bayern, im Tessin, in der Türkei, in Hongkong, Japan und Singapur" loading="lazy"></picture></a>
   </div>
@@ -614,8 +615,8 @@ footer{border-top:1px solid var(--line);padding:60px clamp(20px,6vw,80px) 44px;b
 <section id="tools" class="tools">
   <div class="wrap">
     <p class="kicker reveal">Tools</p>
-    <h2 class="reveal">Vier Rechner, null Anmeldung</h2>
-    <p class="tools-lede reveal">Für alle Golfer und Langstrecken-Wiederholungstäter gibt es hier drei kleine Rechner für den Golfplatz und einen Jetlag-Rechner für die innere Uhr nach Flügen über mehrere Zeitzonen. Deine Eingaben bleiben im Browser, ein Konto braucht es nicht.</p>
+    <h2 class="reveal">Fünf Rechner, null Anmeldung</h2>
+    <p class="tools-lede reveal">Für alle Golfer und Langstrecken-Wiederholungstäter gibt es hier vier kleine Rechner für den Golfplatz und einen Jetlag-Rechner für die innere Uhr nach Flügen über mehrere Zeitzonen. Deine Eingaben bleiben im Browser, ein Konto braucht es nicht.</p>
     <div class="tool-grid reveal">
       <a class="tool-card" href="tools/handicap-rechner.html">
         <picture><source type="image/webp" srcset="assets/images/tools/tool-handicap-rechner.webp"><img class="tool-img" src="assets/images/tools/tool-handicap-rechner.jpg" width="1200" height="675" alt="Illustration: helle Scorecard mit Lochnummern, Par und Schlagzahlen, darauf ein goldener Bleistift und ein weißer Golfball mit Dimples" loading="lazy"></picture>
@@ -636,6 +637,13 @@ footer{border-top:1px solid var(--line);padding:60px clamp(20px,6vw,80px) 44px;b
         <span class="tag">Golf · Physik</span>
         <h3>Golf-Physik: Flugbahn-Rechner mit Smash Factor und Spin-Loft</h3>
         <p>Abflug und Backspin einstellen, der Rechner zeichnet die Flugbahn des Balls beim Drive. Geeicht an TrackMan-Daten.</p>
+        <span class="go">Rechner öffnen →</span>
+      </a>
+      <a class="tool-card" href="tools/schlaegerdistanzen.html">
+        <picture><source type="image/webp" srcset="assets/images/tools/tool-schlaegerdistanzen.webp"><img class="tool-img" src="assets/images/tools/tool-schlaegerdistanzen.jpg" width="1200" height="675" alt="Illustration: neun Golfschläger nebeneinander, von links nach rechts immer länger, rechts ein goldener Driver und ein weißer Golfball mit Dimples, zwischen zwei Eisen eine pink gestrichelte Lücke" loading="lazy"></picture>
+        <span class="tag">Golf · Schläger</span>
+        <h3>Mein Bag: Schlägerdistanzen eintragen und Lücken finden</h3>
+        <p>Carry-Weite für jeden Schläger eintragen, die Seite zeigt Lücken und Doppelungen im Bag. Dazu ein Vergleich mit Durchschnittswerten nach Handicap.</p>
         <span class="go">Rechner öffnen →</span>
       </a>
       <a class="tool-card" href="tools/jetlag-rechner.html">
