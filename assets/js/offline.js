@@ -1,9 +1,21 @@
 /* Offline-Modus der Golf-Rechner: speichert erst nach Klick (Service Worker /sw.js). */
 (function () {
   var box = document.getElementById('offline-box');
-  if (!box || !('serviceWorker' in navigator) || !('caches' in window)) return;
-  var CACHE = 'tf-golf-offline-v1';
+  if (!box) return;
   var en = document.documentElement.lang === 'en';
+  if (!('serviceWorker' in navigator) || !('caches' in window)) {
+    // iPhone und iPad: Chrome, Edge und Firefox dürfen dort keinen Service Worker nutzen, nur Safari.
+    var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (ios) {
+      box.querySelector('p').textContent = en
+        ? 'On iPhone and iPad, saving for offline only works in Safari. Open this page there and the button appears here.'
+        : 'Offline speichern klappt auf iPhone und iPad nur in Safari. Öffne diese Seite dort, dann erscheint hier die Schaltfläche.';
+      box.querySelector('button').hidden = true;
+      box.hidden = false;
+    }
+    return;
+  }
+  var CACHE = 'tf-golf-offline-v1';
   var T = en ? {
     off: 'Signal can be weak on the course. One tap saves the five golf calculators in this browser, after that they open without reception too.',
     save: 'Save for offline', busy: 'Saving …',
