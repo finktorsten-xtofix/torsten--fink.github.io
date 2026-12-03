@@ -270,7 +270,7 @@
     <button class="btn" id="saveCourse" type="button">Platz in diesem Browser merken</button>
 
     <h3>Zusatz: Platz mit Mitspielern teilen</h3>
-    <p class="note">Der Link enthält nur Platzdaten: Par und Stroke Index jedes Lochs, dazu Course Rating und Slope. Deine Schläge und dein Handicap stehen nicht darin. Wer den Link öffnet, hat den Platz sofort auf seiner Scorekarte. Die Werte landen dabei sichtbar in der Adresse und im Browserverlauf. Vor der Runde bitte mit der Scorekarte des Clubs abgleichen, verbindlich sind nur deren Angaben.</p>
+    <p class="note">Der Link enthält nur Platzdaten: den Namen von Platz und Abschlag, Par und Stroke Index jedes Lochs, dazu Course Rating und Slope. Deine Schläge und dein Handicap stehen nicht darin. Wer den Link öffnet, hat den Platz sofort auf seiner Scorekarte. Die Werte landen dabei sichtbar in der Adresse und im Browserverlauf. Vor der Runde bitte mit der Scorekarte des Clubs abgleichen, verbindlich sind nur deren Angaben.</p>
     <button class="btn ghost" id="saveLink" type="button">Link zum Platz erzeugen</button>
     <div class="msg" id="saveMsg" role="status" aria-live="polite"></div>
   </div>
@@ -662,6 +662,8 @@ if (typeof module !== 'undefined') module.exports = STB;
   /* --- Link: Platz in der Adresse ablegen --- */
   function toHash(){
     const p = new URLSearchParams();
+    const name = $('courseName').value.trim().slice(0, 80);
+    if (name) p.set('name', name);
     p.set('h', holes());
     if (holes() === 9) p.set('n', radio('nine'));
     p.set('par', state.par.map(v => v ?? 0).join(''));
@@ -673,6 +675,7 @@ if (typeof module !== 'undefined') module.exports = STB;
   function fromHash(){
     if (!location.hash || location.hash.length < 3) return;
     const p = new URLSearchParams(location.hash.slice(1));
+    if (p.get('name')) $('courseName').value = p.get('name').slice(0, 80);
     if (p.get('h') === '9') document.querySelector('input[name="holes"][value="9"]').checked = true;
     if (p.get('n') === 'back') document.querySelector('input[name="nine"][value="back"]').checked = true;
     const par = (p.get('par') || '').slice(0, 18);
@@ -754,7 +757,8 @@ if (typeof module !== 'undefined') module.exports = STB;
     state.par = new Array(18).fill(null); state.si = new Array(18).fill(null); state.sc = new Array(18).fill(null);
     $('courseName').value = '';
     fromHash();
-    msg($('saveMsg'), 'Platz aus einem geteilten Link geladen. Bitte mit der Scorekarte abgleichen.');
+    const shared = $('courseName').value.trim();
+    msg($('saveMsg'), (shared ? shared : 'Platz') + ' aus einem geteilten Link geladen. Bitte mit der Scorekarte abgleichen.');
   }
   prefillHi();
   syncVisibility();
