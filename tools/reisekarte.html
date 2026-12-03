@@ -73,6 +73,9 @@
   .pin.group text.count{font-size:12px;font-weight:600;fill:var(--night);stroke:none}
   .map-inset .pin text{font-size:15px}
   .pin:hover .dot,.pin:focus-visible .dot,.pin.active .dot{fill:var(--neon)}
+  .pin:not(.group) .dot{animation:puls 3.8s ease-in-out infinite}
+  .pin:hover .dot,.pin:focus-visible .dot,.pin.active .dot{animation:none}
+  @keyframes puls{50%{opacity:.4}}
   .pin:focus-visible .hit{stroke:var(--neon);stroke-width:2}
   .map-note{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;color:var(--paper-dim);margin:10px 2px 0}
 
