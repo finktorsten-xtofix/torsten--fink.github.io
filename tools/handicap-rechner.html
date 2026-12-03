@@ -26,6 +26,8 @@
 <meta name="theme-color" content="#0B0D12">
 <link rel="icon" href="../assets/images/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/images/brand/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="../assets/css/offline.css">
 <link rel="stylesheet" href="../assets/css/fonts.css">
 <link rel="stylesheet" href="../assets/css/story.css">
 <script type="application/ld+json">
@@ -40,7 +42,7 @@
   "isAccessibleForFree":true,
   "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
   "description":"Berechnet Score Differential, Handicap-Index und Course Handicap nach dem World Handicap System in der DGV-Fassung, mit 9-Loch-Runden, PCC und sichtbarem Rechenweg.",
-  "dateModified":"2026-12-02T00:00:00+01:00",
+  "dateModified":"2026-12-03T00:00:00+01:00",
   "workTranslation":{"@type":"WebApplication","url":"https://torsten-fink.de/tools/handicap-calculator.html","inLanguage":"en"},
   "author":{"@type":"Person","@id":"https://torsten-fink.de/#person","name":"Torsten Fink","url":"https://torsten-fink.de/"}
 }
@@ -216,6 +218,8 @@
 </div>
 
 <div class="tool-wrap">
+
+  <div class="offline-box" id="offline-box" hidden><p></p><button type="button"></button><a href="../datenschutz.html">Datenschutz</a></div>
 
   <div class="card">
     <p>Trag deine Runden ein. Das gewertete Bruttoergebnis (GBE) steht auf der Ergebnisliste, Course Rating und Slope auf der Scorekarte. Bei jeder Zahl kannst du aufklappen, wie sie zustande kommt.</p>
@@ -899,5 +903,6 @@ if (typeof module !== 'undefined') module.exports = WHS;
   render();
 })();
 </script>
+<script src="../assets/js/offline.js" defer></script>
 </body>
 </html>

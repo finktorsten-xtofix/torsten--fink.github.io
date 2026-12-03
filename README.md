@@ -51,6 +51,7 @@ Neun Reisegeschichten zwischen Kamakura und Bad Heilbrunn, dazu eine Golf-Story 
 - **Hosting:** GitHub Pages, Custom Domain `torsten-fink.de` (CNAME-Datei im Root — nicht löschen!), HTTPS erzwungen
 - **Stack:** Pures HTML/CSS, kein Framework, kein Build-Prozess, keine Cookies
 - **Reichweitenmessung:** Umami Cloud, cookielos, auf allen Seiten eingebunden. Handicap-Rechner (deutsch und englisch), Stableford-Rechner und Mein Bag speichern Eingaben nur im `localStorage` des Browsers. Auf beiden Handicap-Seiten zählt Umami die Ereignisse `hcp-round-saved` und `hcp-course-handicap` mit den Eigenschaften `lang` und `holes`, um die Nutzung der Sprachfassungen zu vergleichen. Details in `datenschutz.html`, Abschnitte 5 und 6.
+- **Offline-Modus:** Die fünf Golf-Rechner (Handicap deutsch, Handicap englisch, Stableford, Golf-Physik, Mein Bag) lassen sich per Klick auf „Offline speichern“ im Browser ablegen. `sw.js` speichert dann 35 Dateien im Cache `tf-golf-offline-v1` (Seiten erst aus dem Netz, sonst aus dem Speicher, sonst `offline.html`; Dateien aus dem Speicher, im Hintergrund aufgefrischt). Fremde Adressen wie Umami fasst der Service Worker nicht an. Umami-Ereignisse `offline-on` und `offline-off` ohne Eigenschaften. Neue Version: Konstante `CACHE` in `sw.js` und `assets/js/offline.js` hochzählen.
 - **Design:** Dunkles Kino-Theme, EXIF-Daten als Gestaltungselement, japanische Typografie, Filmstreifen-Galerie
 - **Schriften:** Syne · Instrument Sans · IBM Plex Mono · Noto Serif JP · Noto Serif SC, lokal gehostet in `assets/fonts/` (Fontsource, SIL Open Font License), eingebunden über `assets/css/fonts.css`. Noto Serif JP und SC enthalten nur die Zeichenbereiche, die auf der Website vorkommen. Für neue Kanji in einer Story den passenden Bereich aus dem Fontsource-Paket ergänzen, sonst zeigt der Browser für dieses Zeichen eine Ersatzschrift.
 - **IndexNow:** GitHub-Aktion `.github/workflows/indexnow.yml` meldet nach jedem Push auf `main` neue oder geänderte HTML-Seiten an Bing und die übrigen IndexNow-Suchmaschinen (nicht Google). Von Hand unter Actions → IndexNow → Run workflow: alle Seiten aus `sitemap.xml`. Schlüsseldatei `705f3334de5bd9d14abfc21e1fd270c6.txt` im Root nicht löschen.
@@ -62,9 +63,14 @@ Neun Reisegeschichten zwischen Kamakura und Bad Heilbrunn, dazu eine Golf-Story 
 ├── index.html            Startseite
 ├── stories/              Neun Reisegeschichten + eine Golf-Story (Herzogenaurach)
 ├── guides/               Reise-Wissen: Tokio zu Fuß, Verbeugen in Japan, Tai Chi in Hongkong
+├── offline.html          Übersicht der offline gespeicherten Golf-Rechner (noindex, Startseite der installierten App)
+├── sw.js                 Service Worker des Offline-Modus (nur nach Klick auf „Offline speichern“)
+├── manifest.webmanifest  Web-App-Manifest „Golf-Rechner“
 ├── tools/                Interaktive Tools: Handicap-Rechner (deutsch und englisch), Stableford-Rechner, Golf-Physik, Jetlag-Rechner, Mein Bag, Reisekarte, Länderkarte
 ├── assets/
 │   ├── css/story.css     Stylesheet der Unterseiten
+│   ├── css/offline.css   Box „Offline speichern“
+│   ├── js/offline.js     Schaltfläche „Offline speichern“ und „Offline-Speicher löschen“
 │   └── images/           Optimierte Fotos (Startseite, stories/, guides/, tools/)
 ├── impressum.html        § 5 DDG
 ├── datenschutz.html      DSGVO

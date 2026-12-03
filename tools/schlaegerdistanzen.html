@@ -22,6 +22,8 @@
 <meta name="theme-color" content="#0B0D12">
 <link rel="icon" href="../assets/images/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/images/brand/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="../assets/css/offline.css">
 <link rel="stylesheet" href="../assets/css/fonts.css">
 <link rel="stylesheet" href="../assets/css/story.css">
 <script type="application/ld+json">
@@ -44,7 +46,7 @@
    "image": "https://torsten-fink.de/assets/images/tools/tool-schlaegerdistanzen.jpg",
    "description": "Tabelle für die Carry-Weite jedes Schlägers. Sortiert die Werte, zeigt Abstände zwischen den Schlägern und vergleicht mit Durchschnittswerten von Shot Scope nach Handicap. Speichert nur im Browser.",
    "datePublished": "2026-12-02T00:00:00+01:00",
-   "dateModified": "2026-12-02T00:00:00+01:00",
+   "dateModified": "2026-12-03T00:00:00+01:00",
    "author": {
     "@type": "Person",
     "@id": "https://torsten-fink.de/#person",
@@ -187,6 +189,8 @@
 </div>
 
 <div class="tool-wrap">
+
+  <div class="offline-box" id="offline-box" hidden><p></p><button type="button"></button><a href="../datenschutz.html">Datenschutz</a></div>
 
   <div class="card">
     <p>Auf dem Platz entscheidet die Carry-Weite über die Schlägerwahl, also die Strecke, die der Ball in der Luft zurücklegt. Hier trägst du sie für jeden Schläger ein. Wo zwei Schläger fast gleich weit tragen, verschenkst du einen Platz im Bag. Wo eine große Lücke klafft, fehlt dir eine Weite. Beides zeigt die Tabelle sofort. Zum Vergleich stehen weiter unten Durchschnittswerte anderer Golfer nach Handicap.</p>
@@ -444,5 +448,6 @@
   render();
 })();
 </script>
+<script src="../assets/js/offline.js" defer></script>
 </body>
 </html>

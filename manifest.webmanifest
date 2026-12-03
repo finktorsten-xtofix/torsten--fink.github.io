@@ -1,0 +1,30 @@
+{
+  "name": "Golf-Rechner von Torsten Fink",
+  "short_name": "Golf-Rechner",
+  "id": "/offline.html",
+  "start_url": "/offline.html",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "de",
+  "background_color": "#0B0D12",
+  "theme_color": "#0B0D12",
+  "description": "Die fünf Golf-Rechner von torsten-fink.de, auch ohne Netz.",
+  "icons": [
+    {
+      "src": "/assets/images/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/brand/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

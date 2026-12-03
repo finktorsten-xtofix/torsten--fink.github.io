@@ -22,6 +22,8 @@
 <meta name="theme-color" content="#0B0D12">
 <link rel="icon" href="../assets/images/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/images/brand/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="../assets/css/offline.css">
 <link rel="stylesheet" href="../assets/css/fonts.css">
 <link rel="stylesheet" href="../assets/css/story.css">
 <script type="application/ld+json">
@@ -37,7 +39,7 @@
   "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
   "description":"Berechnet Playing Handicap nach dem World Handicap System, verteilt die Vorgabeschläge nach Stroke Index auf die Löcher und zählt Netto- und Brutto-Stablefordpunkte für 18 oder 9 Löcher, mit sichtbarem Rechenweg.",
   "datePublished":"2026-10-15T00:00:00+02:00",
-  "dateModified":"2026-10-15T00:00:00+02:00",
+  "dateModified":"2026-12-03T00:00:00+01:00",
   "author":{"@type":"Person","@id":"https://torsten-fink.de/#person","name":"Torsten Fink","url":"https://torsten-fink.de/"}
 }
 </script>
@@ -165,6 +167,8 @@
 </div>
 
 <div class="tool-wrap">
+
+  <div class="offline-box" id="offline-box" hidden><p></p><button type="button"></button><a href="../datenschutz.html">Datenschutz</a></div>
 
   <div class="card">
     <p>Oben die Werte von der Scorekarte, darunter Loch für Loch deine Schläge. Die Punkte laufen sofort mit, das klappt auch auf dem Handy während der Runde.</p>
@@ -760,5 +764,6 @@ if (typeof module !== 'undefined') module.exports = STB;
   restoring = false;   // ab jetzt speichert jede Eingabe, vorher nichts
 })();
 </script>
+<script src="../assets/js/offline.js" defer></script>
 </body>
 </html>
