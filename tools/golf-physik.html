@@ -22,6 +22,8 @@
 <meta name="theme-color" content="#0B0D12">
 <link rel="icon" href="../assets/images/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/images/brand/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="../assets/css/offline.css">
 <link rel="stylesheet" href="../assets/css/fonts.css">
 <link rel="stylesheet" href="../assets/css/story.css">
 <script type="application/ld+json">
@@ -40,7 +42,7 @@
       "description":"Berechnet die Flugbahn eines Drives aus Schlägerkopfgeschwindigkeit, Smash Factor, Abflugwinkel und Backspin. Das Modell ist an TrackMan-Messwerten geeicht, die Carry-Weite weicht um höchstens rund 2 Prozent ab.",
       "image":"https://torsten-fink.de/assets/images/tools/golf-physik-flugbahnen.jpg",
       "datePublished":"2026-11-20T00:00:00+01:00",
-      "dateModified":"2026-12-02T00:00:00+01:00",
+      "dateModified":"2026-12-03T00:00:00+01:00",
       "author":{"@type":"Person","@id":"https://torsten-fink.de/#person","name":"Torsten Fink","url":"https://torsten-fink.de/"}
     },
     {
@@ -144,6 +146,8 @@
 </div>
 
 <div class="tool-wrap">
+
+  <div class="offline-box" id="offline-box" hidden><p></p><button type="button"></button><a href="../datenschutz.html">Datenschutz</a></div>
 
   <div class="card">
     <p>Beim Abschlag entscheiden zwei Dinge über die Weite: wie schnell der Ball die Schlagfläche verlässt und mit welchem Winkel und Drall er startet. Meine eigenen Werte vom Launch Monitor habe ich nie notiert. Sie waren zu schlecht dafür. Deshalb startet der Rechner mit dem durchschnittlichen Amateur aus den TrackMan-Daten. Er schwingt mit 150 km/h (93 mph), sein Ball startet mit 12,6 Grad und 3.275 Umdrehungen pro Minute Backspin. Das ergibt laut TrackMan 204 Yards Carry, rund 187 Meter.</p>
@@ -413,5 +417,6 @@
   update(true);
 })();
 </script>
+<script src="../assets/js/offline.js" defer></script>
 </body>
 </html>

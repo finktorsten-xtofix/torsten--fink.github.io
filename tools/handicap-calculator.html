@@ -26,6 +26,8 @@
 <meta name="theme-color" content="#0B0D12">
 <link rel="icon" href="../assets/images/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/images/brand/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="../assets/css/offline.css">
 <link rel="stylesheet" href="../assets/css/fonts.css">
 <link rel="stylesheet" href="../assets/css/story.css">
 <script type="application/ld+json">
@@ -40,7 +42,7 @@
   "isAccessibleForFree":true,
   "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
   "description":"Calculates Score Differential, Handicap Index and Course Handicap under the World Handicap System, with 9-hole rounds, PCC, an optional German DGV mode and every step shown.",
-  "dateModified":"2026-11-09T00:00:00+01:00",
+  "dateModified":"2026-12-03T00:00:00+01:00",
   "workTranslation":{"@type":"WebApplication","url":"https://torsten-fink.de/tools/handicap-rechner.html","inLanguage":"de"},
   "author":{"@type":"Person","@id":"https://torsten-fink.de/#person","name":"Torsten Fink","url":"https://torsten-fink.de/","sameAs":["https://www.instagram.com/torstenfinkbayern/"]}
 }
@@ -216,6 +218,8 @@
 </div>
 
 <div class="tool-wrap">
+
+  <div class="offline-box" id="offline-box" hidden><p></p><button type="button"></button><a href="../datenschutz.html" hreflang="de">Privacy (German)</a></div>
 
   <div class="card">
     <p>Enter your rounds. The adjusted gross score is on your club's results list, Course Rating and Slope are on the scorecard. Every number can be expanded to show how it was calculated.</p>
@@ -907,5 +911,6 @@ if (typeof module !== 'undefined') module.exports = WHS;
   render();
 })();
 </script>
+<script src="../assets/js/offline.js" defer></script>
 </body>
 </html>

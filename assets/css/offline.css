@@ -1,0 +1,10 @@
+/* Box „Offline speichern“ auf den Golf-Rechnern */
+.offline-box{border:1px solid var(--line);background:var(--night-2);padding:14px 18px;margin-bottom:22px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.offline-box[hidden]{display:none}
+.offline-box p{margin:0;font-size:.88rem;line-height:1.6;color:var(--paper-dim);flex:1 1 280px}
+.offline-box button{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--neon);background:none;border:1px solid var(--neon);padding:10px 14px;cursor:pointer}
+.offline-box button.quiet{color:var(--paper-dim);border-color:var(--line)}
+.offline-box button:disabled{opacity:.6;cursor:default}
+@media (hover:hover){.offline-box button:hover:not(:disabled){background:var(--neon);color:var(--night)}.offline-box button.quiet:hover:not(:disabled){background:none;color:var(--paper);border-color:var(--paper-dim)}}
+.offline-box button:focus-visible{outline:2px solid var(--neon);outline-offset:2px}
+.offline-box a{color:var(--paper-dim);font-size:.82rem}
