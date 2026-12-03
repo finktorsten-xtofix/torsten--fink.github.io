@@ -23,7 +23,7 @@
 <link rel="sitemap" type="application/xml" href="sitemap.xml">
 <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
-<link rel="preload" as="image" href="assets/images/hongkong-nacht.webp" imagesrcset="assets/images/hongkong-nacht-800.webp 800w, assets/images/hongkong-nacht.webp 1200w" imagesizes="100vw" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/images/hongkong-chungking-mansions.webp" imagesrcset="assets/images/hongkong-chungking-mansions-800.webp 800w, assets/images/hongkong-chungking-mansions-1200.webp 1200w, assets/images/hongkong-chungking-mansions.webp 1600w" imagesizes="(max-aspect-ratio: 1/1) 192vh, 100vw" type="image/webp" fetchpriority="high">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -177,11 +177,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--neon);outline-offse
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;
   padding:120px clamp(20px,6vw,80px) 80px}
 .hero-bg{position:absolute;inset:0;z-index:0}
-.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.44;transform:scale(1.08);animation:slowzoom 24s ease-out forwards}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:1;transform:scale(1.08);animation:slowzoom 24s ease-out forwards}
 @keyframes slowzoom{to{transform:scale(1)}}
 .hero-bg::after{content:"";position:absolute;inset:0;background:
-  radial-gradient(ellipse at 70% 20%,rgba(255,92,138,.14),transparent 55%),
-  linear-gradient(to bottom,rgba(11,13,18,.35) 0%,rgba(11,13,18,.72) 70%,var(--night) 100%)}
+  linear-gradient(to bottom,rgba(11,13,18,.5) 0%,transparent 22%,transparent 78%,var(--night) 100%),
+  linear-gradient(to right,rgba(11,13,18,.9) 0%,rgba(11,13,18,.84) 40%,rgba(11,13,18,.4) 64%,transparent 86%)}
+.hero .exif,.hero .kicker,.hero p.lede{text-shadow:0 1px 3px rgba(11,13,18,.9),0 0 18px rgba(11,13,18,.8)}
+@media(max-aspect-ratio:1/1){.hero-bg::after{background:
+  linear-gradient(to bottom,rgba(11,13,18,.66) 0%,rgba(11,13,18,.72) 40%,rgba(11,13,18,.8) 80%,var(--night) 100%)}}
 .hero-inner{position:relative;z-index:2;max-width:1200px;width:100%;margin:0 auto}
 .exif{font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);display:flex;gap:1.4em;flex-wrap:wrap}
 .exif .dot{color:var(--neon)}
@@ -431,10 +434,10 @@ footer{border-top:1px solid var(--line);padding:60px clamp(20px,6vw,80px) 44px;b
 
 <header class="hero" id="top">
   <div class="hero-bg">
-    <picture><source type="image/webp" srcset="assets/images/hongkong-nacht-800.webp 800w, assets/images/hongkong-nacht.webp 1200w" sizes="100vw"><img src="assets/images/hongkong-nacht.jpg" srcset="assets/images/hongkong-nacht-800.jpg 800w, assets/images/hongkong-nacht.jpg 1200w" sizes="100vw" width="1200" height="1600" alt="Blick von oben auf die nächtlichen Hochhausschluchten von Hongkong"></picture>
+    <picture><source type="image/webp" srcset="assets/images/hongkong-chungking-mansions-800.webp 800w, assets/images/hongkong-chungking-mansions-1200.webp 1200w, assets/images/hongkong-chungking-mansions.webp 1600w" sizes="(max-aspect-ratio: 1/1) 192vh, 100vw"><img src="assets/images/hongkong-chungking-mansions.jpg" srcset="assets/images/hongkong-chungking-mansions-800.jpg 800w, assets/images/hongkong-chungking-mansions-1200.jpg 1200w, assets/images/hongkong-chungking-mansions.jpg 1600w" sizes="(max-aspect-ratio: 1/1) 192vh, 100vw" width="1600" height="899" alt="Eingang der Chungking Mansions an der Nathan Road in Tsim Sha Tsui, Hongkong, davor Fußgänger am Zebrastreifen, ein weißer und ein roter Doppeldeckerbus"></picture>
   </div>
   <div class="hero-inner">
-    <p class="exif"><span>f/1.8</span><span class="dot">·</span><span>1/60&nbsp;s</span><span class="dot">·</span><span>ISO&nbsp;3200</span><span class="dot">·</span><span>Hongkong, 23:47&nbsp;Uhr</span></p>
+    <p class="exif"><span>f/5.4</span><span class="dot">·</span><span>1/80&nbsp;s</span><span class="dot">·</span><span>ISO&nbsp;320</span><span class="dot">·</span><span>Tsim Sha Tsui, Hongkong, 15:25&nbsp;Uhr</span></p>
     <p class="kicker" style="margin:14px 0 0">Reisefotograf aus Fürth</p>
     <h1>Reise&shy;geschichten zwischen <span class="neon">Tokio und Bayern</span></h1>
     <p class="lede">Immer wieder <strong class="city-neon">Tokio</strong> und <strong class="city-neon">Hongkong</strong>, und alles, was auf den Wegen dazwischen hängen bleibt. Mit Kamera und Notizbuch halte ich Städte so fest, wie ich sie erlebe, ohne Bucket-Lists abzuarbeiten.</p>
