@@ -27,8 +27,8 @@
 <link rel="sitemap" type="application/xml" href="sitemap.xml">
 <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
-<link rel="preload" as="image" href="assets/images/hongkong-chungking-mansions-hoch.webp" imagesrcset="assets/images/hongkong-chungking-mansions-hoch-800.webp 800w, assets/images/hongkong-chungking-mansions-hoch.webp 997w" imagesizes="100vw" type="image/webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
-<link rel="preload" as="image" media="(min-aspect-ratio: 10001/10000)" href="assets/images/hongkong-chungking-mansions.webp" imagesrcset="assets/images/hongkong-chungking-mansions-800.webp 800w, assets/images/hongkong-chungking-mansions-1200.webp 1200w, assets/images/hongkong-chungking-mansions.webp 1600w" imagesizes="(max-aspect-ratio: 1/1) 192vh, 100vw" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/images/startseite-sakefaesser-hoch.webp" imagesrcset="assets/images/startseite-sakefaesser-hoch-800.webp 800w, assets/images/startseite-sakefaesser-hoch-1200.webp 1200w, assets/images/startseite-sakefaesser-hoch.webp 1600w" imagesizes="100vw" type="image/webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+<link rel="preload" as="image" media="(min-aspect-ratio: 10001/10000)" href="assets/images/hongkong-chungking-mansions.webp" imagesrcset="assets/images/hongkong-chungking-mansions-800.webp 800w, assets/images/hongkong-chungking-mansions-1200.webp 1200w, assets/images/hongkong-chungking-mansions.webp 1600w" imagesizes="100vw" type="image/webp" fetchpriority="high">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -190,9 +190,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--neon);outline-offse
 .hero .exif,.hero .kicker,.hero p.lede{text-shadow:0 1px 3px rgba(11,13,18,.9),0 0 18px rgba(11,13,18,.8)}
 @media(max-aspect-ratio:1/1){.hero-bg::after{background:
   linear-gradient(to bottom,rgba(11,13,18,.8) 0%,rgba(11,13,18,.82) 40%,rgba(11,13,18,.84) 80%,var(--night) 100%)}}
+.hero .exif-hand,.hero-bg .bild-hand{display:none}
 @media(max-aspect-ratio:1/1){.hero{flex-direction:column;align-items:stretch;padding:64px 0 56px}
-.hero-bg{position:relative;inset:auto;height:58svh;margin:0 0 28px;overflow:hidden}
-.hero-bg img{object-position:50% 45%}
+.hero-bg{position:relative;inset:auto;height:auto;aspect-ratio:1600/1472;margin:0 0 28px;overflow:hidden}
+.hero-bg img{object-position:50% 50%}
+.hero .exif-desk,.hero-bg .bild-desk{display:none}.hero .exif-hand{display:flex}.hero-bg .bild-hand{display:block}
 .hero-bg::after{background:linear-gradient(to bottom,rgba(11,13,18,.35) 0%,transparent 16%,transparent 82%,var(--night) 100%)}
 .hero-inner{padding:0 clamp(20px,6vw,80px)}}
 .hero-inner{position:relative;z-index:2;max-width:1200px;width:100%;margin:0 auto}
@@ -444,10 +446,12 @@ footer{border-top:1px solid var(--line);padding:60px clamp(20px,6vw,80px) 44px;b
 
 <header class="hero" id="top">
   <div class="hero-bg">
-    <picture><source media="(max-aspect-ratio: 1/1)" type="image/webp" srcset="assets/images/hongkong-chungking-mansions-hoch-800.webp 800w, assets/images/hongkong-chungking-mansions-hoch.webp 997w" sizes="100vw" width="997" height="1600"><source media="(max-aspect-ratio: 1/1)" srcset="assets/images/hongkong-chungking-mansions-hoch-800.jpg 800w, assets/images/hongkong-chungking-mansions-hoch.jpg 997w" sizes="100vw" width="997" height="1600"><source type="image/webp" srcset="assets/images/hongkong-chungking-mansions-800.webp 800w, assets/images/hongkong-chungking-mansions-1200.webp 1200w, assets/images/hongkong-chungking-mansions.webp 1600w" sizes="(max-aspect-ratio: 1/1) 192vh, 100vw"><img src="assets/images/hongkong-chungking-mansions.jpg" srcset="assets/images/hongkong-chungking-mansions-800.jpg 800w, assets/images/hongkong-chungking-mansions-1200.jpg 1200w, assets/images/hongkong-chungking-mansions.jpg 1600w" sizes="(max-aspect-ratio: 1/1) 192vh, 100vw" width="1600" height="899" alt="Eingang der Chungking Mansions an der Nathan Road in Tsim Sha Tsui, Hongkong, davor ein rotes Taxi zwischen einem gelben Flughafenbus und einem weißen Doppeldeckerbus, Fußgänger am Zebrastreifen"></picture>
+    <picture><source media="(max-aspect-ratio: 1/1)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><source type="image/webp" srcset="assets/images/hongkong-chungking-mansions-800.webp 800w, assets/images/hongkong-chungking-mansions-1200.webp 1200w, assets/images/hongkong-chungking-mansions.webp 1600w" sizes="100vw"><img class="bild-desk" src="assets/images/hongkong-chungking-mansions.jpg" srcset="assets/images/hongkong-chungking-mansions-800.jpg 800w, assets/images/hongkong-chungking-mansions-1200.jpg 1200w, assets/images/hongkong-chungking-mansions.jpg 1600w" sizes="100vw" width="1600" height="899" alt="Eingang der Chungking Mansions an der Nathan Road in Tsim Sha Tsui, Hongkong, davor ein rotes Taxi zwischen einem gelben Flughafenbus und einem weißen Doppeldeckerbus, Fußgänger am Zebrastreifen"></picture>
+    <picture><source media="(min-aspect-ratio: 10001/10000)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><source type="image/webp" srcset="assets/images/startseite-sakefaesser-hoch-800.webp 800w, assets/images/startseite-sakefaesser-hoch-1200.webp 1200w, assets/images/startseite-sakefaesser-hoch.webp 1600w" sizes="100vw"><img class="bild-hand" src="assets/images/startseite-sakefaesser-hoch.jpg" srcset="assets/images/startseite-sakefaesser-hoch-800.jpg 800w, assets/images/startseite-sakefaesser-hoch-1200.jpg 1200w, assets/images/startseite-sakefaesser-hoch.jpg 1600w" sizes="100vw" width="1600" height="1472" alt="Gestapelte Sakefässer mit den bemalten Etiketten japanischer Brauereien in einem dunklen Holzregal am Meiji-jingū in Tokio"></picture>
   </div>
   <div class="hero-inner">
-    <p class="exif"><span>f/5.4</span><span class="dot">·</span><span>1/80&nbsp;s</span><span class="dot">·</span><span>ISO&nbsp;320</span><span class="dot">·</span><span>Tsim Sha Tsui, Hongkong, 13:36&nbsp;Uhr</span></p>
+    <p class="exif exif-desk"><span>f/5.4</span><span class="dot">·</span><span>1/80&nbsp;s</span><span class="dot">·</span><span>ISO&nbsp;320</span><span class="dot">·</span><span>Tsim Sha Tsui, Hongkong, 13:36&nbsp;Uhr</span></p>
+    <p class="exif exif-hand"><span>f/3.3</span><span class="dot">·</span><span>1/30&nbsp;s</span><span class="dot">·</span><span>ISO&nbsp;125</span><span class="dot">·</span><span>Meiji-jingū, Tokio, 15:03&nbsp;Uhr</span></p>
     <p class="kicker" style="margin:14px 0 0">Reisefotograf aus Fürth</p>
     <h1>Reise&shy;geschichten zwischen <span class="neon">Tokio und Bayern</span></h1>
     <p class="lede">Immer wieder <strong class="city-neon">Tokio</strong> und <strong class="city-neon">Hongkong</strong>, und alles, was auf den Wegen dazwischen hängen bleibt. Mit Kamera und Notizbuch halte ich Städte so fest, wie ich sie erlebe, ohne Bucket-Lists abzuarbeiten.</p>
