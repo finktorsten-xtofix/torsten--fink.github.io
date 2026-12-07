@@ -42,7 +42,7 @@
   "isAccessibleForFree":true,
   "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
   "description":"Calculates Score Differential, Handicap Index and Course Handicap under the World Handicap System, with 9-hole rounds, PCC, an optional German DGV mode and every step shown.",
-  "dateModified":"2026-12-03T00:00:00+01:00",
+  "dateModified":"2026-12-07T00:00:00+01:00",
   "workTranslation":{"@type":"WebApplication","url":"https://torsten-fink.de/tools/handicap-rechner.html","inLanguage":"de"},
   "author":{"@type":"Person","@id":"https://torsten-fink.de/#person","name":"Torsten Fink","url":"https://torsten-fink.de/","sameAs":["https://www.instagram.com/torstenfinkbayern/"]}
 }
@@ -57,7 +57,7 @@
       "name": "Is the result my official handicap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Your official Handicap Index is the one your home club keeps through its national association. The calculator recalculates it from the published Rules of Handicapping. Small differences are possible, especially with 9-hole rounds."
+        "text": "No. Your official Handicap Index is the one your home club keeps through its national association. The calculator recalculates it from the published Rules of Handicapping. Small differences are possible, especially with 9-hole rounds. As soon as you enter rounds, the calculator uses them alone. It only gets close to your club index once you enter your last 20 rounds."
       }
     },
     {
@@ -354,7 +354,7 @@
         <input type="number" id="startHi" step="0.1" placeholder="e.g. 18.4" inputmode="decimal">
       </div>
     </div>
-    <p class="note" style="margin-top:10px">This value is the starting point as long as you have no rounds of your own here. 9-hole rounds need an index at the time of play, otherwise they cannot be converted to 18 holes.</p>
+    <p class="note" style="margin-top:10px">This value is the starting point as long as you have no rounds of your own here. After that it only counts for the DGV 26.5 rule; your index then comes from your rounds alone. So enter your last 20 rounds if you can. 9-hole rounds need an index at the time of play, otherwise they cannot be converted to 18 holes.</p>
     <label class="check" style="margin-top:14px"><input type="checkbox" id="dgv">My home club is in Germany: use the German DGV version. A first index from one score instead of three, and the DGV's 26.5 rule, under which an index between 54 and 26.5 can only go down.</label>
     <button class="btn" id="saveSettings" type="button">Apply settings</button>
     <div class="btn-row">
@@ -421,7 +421,7 @@
 
   <div class="card" id="faq">
     <h2><span class="tag">FAQ</span> Frequently asked questions</h2>
-    <p><strong>Is the result my official handicap?</strong><br>No. Your official Handicap Index is the one your home club keeps through its national association. The calculator recalculates it from the published Rules of Handicapping. Small differences are possible, especially with 9-hole rounds.</p>
+    <p><strong>Is the result my official handicap?</strong><br>No. Your official Handicap Index is the one your home club keeps through its national association. The calculator recalculates it from the published Rules of Handicapping. Small differences are possible, especially with 9-hole rounds. As soon as you enter rounds, the calculator uses them alone. It only gets close to your club index once you enter your last 20 rounds.</p>
     <p><strong>How is a golf handicap calculated?</strong><br>Every round becomes a Score Differential: (113 ÷ Slope) × (adjusted gross score − Course Rating − PCC). The Handicap Index is the average of the best eight of your last 20 differentials. With fewer than 20 scores a table applies, and you need at least three scores for a first index.</p>
     <p><strong>How does a 9-hole round count?</strong><br>The differential for the nine holes played is combined with an expected value for the nine not played: (Handicap Index × 1.04 + 2.4) ÷ 2. That is why a 9-hole round needs a Handicap Index at the time it was played.</p>
     <p><strong>What is the adjusted gross score?</strong><br>Your gross score with every hole capped at net double bogey, which is par plus handicap strokes plus 2. Your club's results list usually shows it.</p>
@@ -503,7 +503,7 @@ const WHS = (() => {
     const history = [];
     const perRound = {};
     let current = null;
-    let lowestEver = null;
+    let lowestEver = startHi;   // DGV 26.5 rule: the club index counts as an index already reached
     let lastCalc = null;
 
     for (const r of sorted){
@@ -844,6 +844,8 @@ if (typeof module !== 'undefined') module.exports = WHS;
     $('chResult').hidden = true;
     if (!isFinite(hi)) return msg(el, 'A Handicap Index is missing. Add rounds or enter a value above.', true);
     if (!isFinite(cr) || !isFinite(slope) || !isFinite(par)) return msg(el, 'Please enter Course Rating, Slope and Par.', true);
+    const crMin = h === 9 ? 25 : 50, crMax = h === 9 ? 45 : 85;
+    if (cr < crMin || cr > crMax) return msg(el, h === 9 ? 'That Course Rating does not fit 9 holes. Is it the 18-hole value?' : 'That Course Rating looks unusual. Please check.', true);
     msg(el, '');
 
     const res = WHS.courseHandicap(hi, cr, slope, par, h);

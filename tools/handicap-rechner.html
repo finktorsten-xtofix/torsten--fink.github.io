@@ -42,7 +42,7 @@
   "isAccessibleForFree":true,
   "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
   "description":"Berechnet Score Differential, Handicap-Index und Course Handicap nach dem World Handicap System in der DGV-Fassung, mit 9-Loch-Runden, PCC und sichtbarem Rechenweg.",
-  "dateModified":"2026-12-03T00:00:00+01:00",
+  "dateModified":"2026-12-07T00:00:00+01:00",
   "workTranslation":{"@type":"WebApplication","url":"https://torsten-fink.de/tools/handicap-calculator.html","inLanguage":"en"},
   "author":{"@type":"Person","@id":"https://torsten-fink.de/#person","name":"Torsten Fink","url":"https://torsten-fink.de/"}
 }
@@ -57,7 +57,7 @@
       "name": "Ist das Ergebnis mein offizielles Handicap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. Verbindlich ist allein der Handicap-Index, den dein Heimatclub über den DGV führt. Der Rechner rechnet ihn nach den veröffentlichten Regeln nach. Kleine Abweichungen sind möglich, vor allem bei 9-Loch-Runden."
+        "text": "Nein. Verbindlich ist allein der Handicap-Index, den dein Heimatclub über den DGV führt. Der Rechner rechnet ihn nach den veröffentlichten Regeln nach. Kleine Abweichungen sind möglich, vor allem bei 9-Loch-Runden. Sobald du Runden einträgst, rechnet der Rechner allein mit ihnen. Nahe an deinen Club-Index kommt er erst mit deinen letzten 20 Runden."
       }
     },
     {
@@ -354,7 +354,7 @@
         <input type="number" id="startHi" step="0.1" placeholder="z. B. 18.4" inputmode="decimal">
       </div>
     </div>
-    <p class="note" style="margin-top:10px">Dieser Wert dient als Ausgangspunkt, solange du hier noch keine eigenen Runden hast. 9-Loch-Runden brauchen einen Index zum Spielzeitpunkt, sonst lassen sie sich nicht hochrechnen.</p>
+    <p class="note" style="margin-top:10px">Dieser Wert dient als Ausgangspunkt, solange du hier noch keine eigenen Runden hast. Danach zählt er nur noch für die 26,5-Bremse, den Index berechnen allein deine Runden. Trag deshalb möglichst deine letzten 20 Runden ein. 9-Loch-Runden brauchen einen Index zum Spielzeitpunkt, sonst lassen sie sich nicht hochrechnen.</p>
     <label class="check" style="margin-top:14px"><input type="checkbox" id="brake" checked>26,5-Bremse des DGV anwenden. Zwischen 54 und 26,5 kann der Index dann nur fallen.</label>
     <button class="btn" id="saveSettings" type="button">Einstellungen übernehmen</button>
     <div class="btn-row">
@@ -419,7 +419,7 @@
 
   <div class="card" id="fragen">
     <h2><span class="tag">FAQ</span> Häufige Fragen</h2>
-    <p><strong>Ist das Ergebnis mein offizielles Handicap?</strong><br>Nein. Verbindlich ist allein der Handicap-Index, den dein Heimatclub über den DGV führt. Der Rechner rechnet ihn nach den veröffentlichten Regeln nach. Kleine Abweichungen sind möglich, vor allem bei 9-Loch-Runden.</p>
+    <p><strong>Ist das Ergebnis mein offizielles Handicap?</strong><br>Nein. Verbindlich ist allein der Handicap-Index, den dein Heimatclub über den DGV führt. Der Rechner rechnet ihn nach den veröffentlichten Regeln nach. Kleine Abweichungen sind möglich, vor allem bei 9-Loch-Runden. Sobald du Runden einträgst, rechnet der Rechner allein mit ihnen. Nahe an deinen Club-Index kommt er erst mit deinen letzten 20 Runden.</p>
     <p><strong>Wie wird das Handicap berechnet?</strong><br>Jede Runde wird zum Score Differential: (113 ÷ Slope) × (GBE − Course Rating − PCC). Der Handicap-Index ist der Durchschnitt der besten acht aus den letzten 20 Differentials. Bei weniger Runden gilt die Tabelle des DGV.</p>
     <p><strong>Wie zählt eine 9-Loch-Runde?</strong><br>Das Differential der gespielten neun Löcher bekommt einen erwarteten Wert für die fehlenden neun dazu: (Handicap-Index × 1,04 + 2,4) ÷ 2. Deshalb braucht eine 9-Loch-Runde einen Index zum Spielzeitpunkt.</p>
     <p><strong>Was ist das GBE?</strong><br>Das gewertete Bruttoergebnis. Jedes Loch zählt darin höchstens mit Netto-Doppelbogey, also Par plus Handicap-Schläge plus 2. Du findest es auf der Ergebnisliste deines Clubs.</p>
@@ -502,7 +502,7 @@ const WHS = (() => {
     const history = [];     // {day, hi} nach jeder Runde
     const perRound = {};    // id -> Details
     let current = null;     // HCPI nach letzter gewerteter Runde
-    let lowestEver = null;  // für 26,5-Bremse
+    let lowestEver = startHi;  // für 26,5-Bremse, der Club-Index zählt als erreichter Wert
     let lastCalc = null;
 
     for (const r of sorted){
@@ -838,6 +838,8 @@ if (typeof module !== 'undefined') module.exports = WHS;
     $('chResult').hidden = true;
     if (!isFinite(hi)) return msg(el, 'Es fehlt ein Handicap-Index. Runden erfassen oder oben einen Wert eintragen.', true);
     if (!isFinite(cr) || !isFinite(slope) || !isFinite(par)) return msg(el, 'Bitte Course Rating, Slope und Par eintragen.', true);
+    const crMin = h === 9 ? 25 : 50, crMax = h === 9 ? 45 : 85;
+    if (cr < crMin || cr > crMax) return msg(el, h === 9 ? 'Das Course Rating passt nicht zu 9 Löchern. Steht auf der Karte vielleicht der 18-Loch-Wert?' : 'Das Course Rating wirkt ungewöhnlich. Bitte prüfen.', true);
     msg(el, '');
 
     const res = WHS.courseHandicap(hi, cr, slope, par, h);
