@@ -42,7 +42,7 @@
   "isAccessibleForFree":true,
   "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
   "description":"Berechnet Score Differential, Handicap-Index und Course Handicap nach dem World Handicap System in der DGV-Fassung, mit 9-Loch-Runden, PCC und sichtbarem Rechenweg.",
-  "dateModified":"2026-12-07T00:00:00+01:00",
+  "dateModified":"2026-12-23T00:00:00+01:00",
   "workTranslation":{"@type":"WebApplication","url":"https://torsten-fink.de/tools/handicap-calculator.html","inLanguage":"en"},
   "author":{"@type":"Person","@id":"https://torsten-fink.de/#person","name":"Torsten Fink","url":"https://torsten-fink.de/"}
 }
@@ -201,6 +201,7 @@
     .hi-value{font-size:2.8rem}
     .round summary{font-size:.7rem;gap:8px}
   }
+  @media(max-width:560px){.tool-hero{padding:92px clamp(20px,6vw,80px) 26px}}
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="b191da8b-4e9a-4245-b89f-618b3c6250c9"></script>
 </head>
@@ -219,16 +220,6 @@
 
 <div class="tool-wrap">
 
-  <div class="offline-box" id="offline-box" hidden><p></p><button type="button"></button><a href="../datenschutz.html">Datenschutz</a></div>
-
-  <div class="card">
-    <p>Trag deine Runden ein. Das gewertete Bruttoergebnis (GBE) steht auf der Ergebnisliste, Course Rating und Slope auf der Scorekarte. Bei jeder Zahl kannst du aufklappen, wie sie zustande kommt.</p>
-    <p>Gespeichert wird ausschließlich in diesem Browser. Kein Konto, kein Upload. Wer am Laptop anfängt, sieht auf dem Handy eine leere Liste, dafür gibt es unten Export und Import.</p>
-    <p>Eine Platzdatenbank fehlt hier mit Absicht. Course Rating und Slope hängen am Abschlag und ändern sich nach jeder Neubewertung, veraltete Werte wären schlimmer als gar keine. Jeden Platz, den du einmal einträgst, merkt sich der Rechner.</p>
-    <p class="note">Spielst du in einem Club außerhalb Deutschlands? Die <a href="handicap-calculator.html" hreflang="en" lang="en">English version</a> rechnet nach dem internationalen WHS-Standard.</p>
-    <p class="note">Verbindlich ist allein der Handicap-Index, den dein Heimatclub über den DGV führt. Dieser Rechner rechnet ihn nach, so genau es die veröffentlichten Regeln erlauben.</p>
-  </div>
-
   <!-- HANDICAP-INDEX -->
   <div class="card" id="index">
     <h2><span class="tag">HCPI</span> Dein Handicap-Index</h2>
@@ -246,6 +237,7 @@
   <!-- RUNDE ERFASSEN -->
   <div class="card" id="erfassen">
     <h2><span class="tag">Neu</span> Runde erfassen</h2>
+    <p>Trag deine Runden ein. Das gewertete Bruttoergebnis (GBE) steht auf der Ergebnisliste, Course Rating und Slope auf der Scorekarte. Bei jeder Zahl kannst du aufklappen, wie sie zustande kommt.</p>
     <div class="grid">
       <div class="field full">
         <span class="lbl" id="holesLbl">Gespielte Löcher</span>
@@ -344,6 +336,15 @@
     <div class="rounds" id="roundsList"><div class="empty">Lade Runden …</div></div>
     <p class="legend"><span class="dot">▢</span> pinker Rahmen: zählt für den Index. Blass: älter als die letzten 20 Runden. Antippen öffnet den Rechenweg.</p>
   </div>
+
+  <div class="card">
+    <p>Gespeichert wird ausschließlich in diesem Browser. Kein Konto, kein Upload. Wer am Laptop anfängt, sieht auf dem Handy eine leere Liste, dafür gibt es unten Export und Import.</p>
+    <p>Eine Platzdatenbank fehlt hier mit Absicht. Course Rating und Slope hängen am Abschlag und ändern sich nach jeder Neubewertung, veraltete Werte wären schlimmer als gar keine. Jeden Platz, den du einmal einträgst, merkt sich der Rechner.</p>
+    <p class="note">Spielst du in einem Club außerhalb Deutschlands? Die <a href="handicap-calculator.html" hreflang="en" lang="en">English version</a> rechnet nach dem internationalen WHS-Standard.</p>
+    <p class="note">Verbindlich ist allein der Handicap-Index, den dein Heimatclub über den DGV führt. Dieser Rechner rechnet ihn nach, so genau es die veröffentlichten Regeln erlauben.</p>
+  </div>
+
+  <div class="offline-box" id="offline-box" hidden><p></p><button type="button"></button><a href="../datenschutz.html">Datenschutz</a></div>
 
   <!-- EINSTELLUNGEN -->
   <div class="card" id="einstellungen">
