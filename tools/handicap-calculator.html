@@ -42,7 +42,7 @@
   "isAccessibleForFree":true,
   "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
   "description":"Calculates Score Differential, Handicap Index and Course Handicap under the World Handicap System, with 9-hole rounds, PCC, an optional German DGV mode and every step shown.",
-  "dateModified":"2026-12-07T00:00:00+01:00",
+  "dateModified":"2026-12-23T00:00:00+01:00",
   "workTranslation":{"@type":"WebApplication","url":"https://torsten-fink.de/tools/handicap-rechner.html","inLanguage":"de"},
   "author":{"@type":"Person","@id":"https://torsten-fink.de/#person","name":"Torsten Fink","url":"https://torsten-fink.de/","sameAs":["https://www.instagram.com/torstenfinkbayern/"]}
 }
@@ -201,6 +201,7 @@
     .hi-value{font-size:2.8rem}
     .round summary{font-size:.7rem;gap:8px}
   }
+  @media(max-width:560px){.tool-hero{padding:92px clamp(20px,6vw,80px) 26px}}
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="b191da8b-4e9a-4245-b89f-618b3c6250c9"></script>
 </head>
@@ -219,16 +220,6 @@
 
 <div class="tool-wrap">
 
-  <div class="offline-box" id="offline-box" hidden><p></p><button type="button"></button><a href="../datenschutz.html" hreflang="de">Privacy (German)</a></div>
-
-  <div class="card">
-    <p>Enter your rounds. The adjusted gross score is on your club's results list, Course Rating and Slope are on the scorecard. Every number can be expanded to show how it was calculated.</p>
-    <p>Everything is stored in this browser only. No account, no upload. If you start on your laptop, your phone will show an empty list, so there is export and import further down.</p>
-    <p>There is no course database on purpose. Course Rating and Slope depend on the tee and change with every re-rating, and outdated values would be worse than none. The calculator remembers every course you enter once.</p>
-    <p class="note">The rules: WHS standard as published by the USGA and The R&amp;A, used by national associations in 135 countries. If your home club is in Germany, switch to the German DGV version under Settings.</p>
-    <p class="note">Your official Handicap Index is the one your home club keeps. This calculator recalculates it as closely as the published rules allow.</p>
-  </div>
-
   <!-- HANDICAP INDEX -->
   <div class="card" id="index">
     <h2><span class="tag">HI</span> Your Handicap Index</h2>
@@ -246,6 +237,7 @@
   <!-- ADD ROUND -->
   <div class="card" id="add-round">
     <h2><span class="tag">New</span> Add a round</h2>
+    <p>Enter your rounds. The adjusted gross score is on your club's results list, Course Rating and Slope are on the scorecard. Every number can be expanded to show how it was calculated.</p>
     <div class="grid">
       <div class="field full">
         <span class="lbl" id="holesLbl">Holes played</span>
@@ -344,6 +336,15 @@
     <div class="rounds" id="roundsList"><div class="empty">Loading rounds …</div></div>
     <p class="legend"><span class="dot">▢</span> pink frame: counts for the index. Faded: older than the last 20 rounds. Tap to see the calculation.</p>
   </div>
+
+  <div class="card">
+    <p>Everything is stored in this browser only. No account, no upload. If you start on your laptop, your phone will show an empty list, so there is export and import further down.</p>
+    <p>There is no course database on purpose. Course Rating and Slope depend on the tee and change with every re-rating, and outdated values would be worse than none. The calculator remembers every course you enter once.</p>
+    <p class="note">The rules: WHS standard as published by the USGA and The R&amp;A, used by national associations in 135 countries. If your home club is in Germany, switch to the German DGV version under Settings.</p>
+    <p class="note">Your official Handicap Index is the one your home club keeps. This calculator recalculates it as closely as the published rules allow.</p>
+  </div>
+
+  <div class="offline-box" id="offline-box" hidden><p></p><button type="button"></button><a href="../datenschutz.html" hreflang="de">Privacy (German)</a></div>
 
   <!-- SETTINGS -->
   <div class="card" id="settings">

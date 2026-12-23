@@ -36,7 +36,7 @@
   "isAccessibleForFree":true,
   "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
   "description":"Berechnet die Zeitverschiebung zwischen zwei Zeitzonen inklusive Sommer- und Winterzeit und erstellt einen Tag-für-Tag-Anpassungsplan für die innere Uhr.",
-  "dateModified":"2026-11-07T00:00:00+01:00",
+  "dateModified":"2026-12-23T00:00:00+01:00",
   "author":{"@type":"Person","@id":"https://torsten-fink.de/#person","name":"Torsten Fink","url":"https://torsten-fink.de/"}
 }
 </script>
@@ -56,6 +56,8 @@
   .tz th{font-family:var(--mono);font-weight:400;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);text-align:left;padding:0 8px 10px 0;border-bottom:1px solid rgba(236,231,220,.18)}
   .tz td{padding:9px 8px 9px 0;border-bottom:1px solid rgba(236,231,220,.08);color:var(--paper)}
   .tz td+td{font-family:var(--mono);color:var(--neon);white-space:nowrap}
+  .frage{font-weight:600;color:var(--paper);margin:18px 0 6px;line-height:1.5}
+  .card h2+.frage{margin-top:0}
   .intro-note{font-size:.92rem;line-height:1.7;color:#CFCabf;margin:0}
 
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -220,21 +222,41 @@
         <tr><td>Tokio, Kamakura</td><td>+8 h</td><td>+7 h</td></tr>
         <tr><td>Hongkong</td><td>+7 h</td><td>+6 h</td></tr>
         <tr><td>Singapur</td><td>+7 h</td><td>+6 h</td></tr>
+        <tr><td>Bangkok</td><td>+6 h</td><td>+5 h</td></tr>
+        <tr><td>Dubai</td><td>+3 h</td><td>+2 h</td></tr>
         <tr><td>Istanbul, Beldibi</td><td>+2 h</td><td>+1 h</td></tr>
+        <tr><td>Moskau</td><td>+2 h</td><td>+1 h</td></tr>
+        <tr><td>Ascona, Tessin</td><td>0 h</td><td>0 h</td></tr>
+        <tr><td>London</td><td>−1 h</td><td>−1 h</td></tr>
+        <tr><td>New York</td><td>−6 h</td><td>−6 h</td></tr>
+        <tr><td>Los Angeles</td><td>−9 h</td><td>−9 h</td></tr>
+        <tr><td>Sydney</td><td>+10 h</td><td>+8 h</td></tr>
+        <tr><td>Auckland</td><td>+12 h</td><td>+10 h</td></tr>
       </tbody>
     </table>
-    <p class="intro-note">Keines der vier Ziele stellt die Uhr um. Deshalb schrumpft der Abstand im deutschen Sommer um eine Stunde. Sommerzeit gilt in Deutschland vom letzten Sonntag im März bis zum letzten Sonntag im Oktober. Faustregel nach Osten: etwa ein Tag Anpassung pro Stunde. Nach Tokio im Winter sind das rund acht Tage.</p>
+    <p class="intro-note">Von Tokio bis Moskau stellt keines der Ziele die Uhr um. Deshalb schrumpft der Abstand dort im deutschen Sommer um eine Stunde. Sommerzeit gilt in Deutschland vom letzten Sonntag im März bis zum letzten Sonntag im Oktober. New York und Los Angeles wechseln an anderen Tagen, im März und um den 1. November fehlt deshalb für ein bis drei Wochen eine Stunde. In Sydney und Auckland ist Sommer, wenn bei uns Winter ist, rund um die Umstellung liegt der Abstand kurz dazwischen. Das Datum im Rechner berücksichtigt das alles.</p>
+  </div>
+
+  <div class="card" id="fragen">
+    <h2><span class="tag">FAQ</span> Häufige Fragen</h2>
+    <p class="frage">Wie groß ist die Zeitverschiebung zwischen Deutschland und Japan?</p>
+    <p class="intro-note">Acht Stunden im Winter, sieben in der deutschen Sommerzeit. Ist es in Deutschland 12 Uhr mittags, zeigt die Uhr in Tokio 20 Uhr, im Sommer 19 Uhr.</p>
+    <p class="frage">Wie lange dauert der Jetlag nach einem Flug von Deutschland nach Japan?</p>
+    <p class="intro-note">Rechne grob mit einem Tag pro Stunde Zeitverschiebung. Das sind im Winter rund acht Tage, im Sommer sieben. Auf dem Rückweg nach Westen geht es schneller, da setzt der Rechner anderthalb Stunden pro Tag an.</p>
+    <p class="frage">Ist der Jetlag nach Osten schlimmer als nach Westen?</p>
+    <p class="intro-note">Meistens ja. Nach Osten musst du früher einschlafen, als deine innere Uhr will. Nach Westen bleibst du länger wach, das fällt den meisten leichter.</p>
   </div>
 
   <div class="card sources">
     <p class="kicker">Quellen &amp; Recherche</p>
-    <p>Die Anpassungsraten dieses Rechners (ca. 1 Stunde pro Tag bei Ostreisen, ca. 1,5 Stunden pro Tag bei Westreisen) folgen der CDC-Reisemedizin-Leitlinie, die sich auf die klinischen AASM-Leitlinien stützt, und decken sich mit einer Studie mit Flugpersonal. Eine systematische Übersichtsarbeit nennt für Westreisen abweichend einen höheren Wert von etwa 2 Stunden pro Tag. Da drei der vier hier genutzten Quellen bei 1,5 Stunden übereinstimmen, wird im Rechner dieser Wert verwendet, die abweichende Angabe steht der Vollständigkeit halber trotzdem mit in der Liste. Wer will, kann selbst nachlesen. Die Tagestipps stammen aus dem CDC Yellow Book. Die Uhrzeit im Lichttipp folgt Roach und Sargent: Nach einem Flug nach Osten liegt der Tiefpunkt der Körpertemperatur bei etwa 4 Uhr plus Zeitverschiebung, Licht davor verschiebt die innere Uhr nach hinten. Gerechnet ist mit einem durchschnittlichen Tagesrhythmus. Der Hinweis zu sehr großen Ostsprüngen stammt aus der Übersicht von Eastman und Burgess. Stand November 2026.</p>
+    <p>Die Anpassungsraten dieses Rechners (ca. 1 Stunde pro Tag bei Ostreisen, ca. 1,5 Stunden pro Tag bei Westreisen) folgen der CDC-Reisemedizin-Leitlinie, die sich auf die klinischen AASM-Leitlinien stützt, und decken sich mit einer Studie mit Flugpersonal. Eine systematische Übersichtsarbeit nennt für Westreisen abweichend einen höheren Wert von etwa 2 Stunden pro Tag. Da drei der vier hier genutzten Quellen bei 1,5 Stunden übereinstimmen, wird im Rechner dieser Wert verwendet, die abweichende Angabe steht der Vollständigkeit halber trotzdem mit in der Liste. Wer will, kann selbst nachlesen. Die Tagestipps stammen aus dem CDC Yellow Book. Die Uhrzeit im Lichttipp folgt Roach und Sargent: Nach einem Flug nach Osten liegt der Tiefpunkt der Körpertemperatur bei etwa 4 Uhr plus Zeitverschiebung, Licht davor verschiebt die innere Uhr nach hinten. Gerechnet ist mit einem durchschnittlichen Tagesrhythmus. Der Hinweis zu sehr großen Ostsprüngen stammt aus der Übersicht von Eastman und Burgess. Stand Dezember 2026.</p>
     <ul>
       <li><a href="https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html" rel="noopener">Jet Lag Disorder, CDC Yellow Book 2026</a></li>
       <li><a href="https://www.medlink.com/articles/jet-lag-disorder" rel="noopener">Jet Lag Disorder, MedLink Neurology</a></li>
       <li><a href="https://www.sciencedirect.com/science/article/abs/pii/S0952197624020086" rel="noopener">Zirkadiane Resynchronisation bei Flugpersonal, ScienceDirect</a></li>
       <li><a href="https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2019.00927/full" rel="noopener">Interventions to Minimize Jet Lag, Roach &amp; Sargent, Frontiers in Physiology</a></li>
       <li><a href="https://stacks.cdc.gov/view/cdc/223129/cdc_223129_DS1.pdf" rel="noopener">How to Travel the World Without Jet Lag, Eastman &amp; Burgess (PDF)</a></li>
+      <li><a href="https://www.iana.org/time-zones" rel="noopener">Zeitverschiebungen der Tabelle: Time Zone Database, IANA</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Time_in_Germany" rel="noopener">Zeit in Deutschland, Wikipedia</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Japan_Standard_Time" rel="noopener">Japan Standard Time, Wikipedia</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Hong_Kong_Time" rel="noopener">Hong Kong Time, Wikipedia</a></li>
