@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Torsten Fink: Reisegeschichten, Fotos und Golf</title>
+    <link>https://torsten-fink.de/</link>
+    <description>Hier melde ich neue Reisegeschichten mit eigenen Fotos. Dazu kommen Reise-Wissen mit Quellen und Neues von den Golf-Rechnern.</description>
+    <language>de-de</language>
+    <copyright>© Torsten Fink. Alle Rechte vorbehalten.</copyright>
+    <lastBuildDate>Thu, 31 Dec 2026 12:25:05 +0100</lastBuildDate>
+    <atom:link href="https://torsten-fink.de/feed.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://torsten-fink.de/assets/images/brand/feed-144.png</url>
+      <title>Torsten Fink: Reisegeschichten, Fotos und Golf</title>
+      <link>https://torsten-fink.de/</link>
+      <width>144</width>
+      <height>144</height>
+    </image>
+    <item>
+      <title>Mein Bag: Schlägerdistanzen eintragen und Lücken finden</title>
+      <link>https://torsten-fink.de/tools/schlaegerdistanzen.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/tools/schlaegerdistanzen.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Tools</category>
+      <description>Trag die Carry-Weite jedes Schlägers ein und sieh, wo im Bag Lücken sind. Mit Vergleich zu Durchschnittswerten nach Handicap, ohne Anmeldung.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/tools/schlaegerdistanzen.html"><img src="https://torsten-fink.de/assets/images/tools/og-schlaegerdistanzen.jpg" width="600" alt="Vorschaubild Mein Bag: Schriftzug Mein Bag, daneben Golfschläger nach Länge aufgereiht, eine Lücke pink markiert, dazu ein Golfball"></a></p>
+<p>Trag die Carry-Weite jedes Schlägers ein und sieh, wo im Bag Lücken sind. Mit Vergleich zu Durchschnittswerten nach Handicap, ohne Anmeldung.</p>
+<p><a href="https://torsten-fink.de/tools/schlaegerdistanzen.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/tools/og-schlaegerdistanzen.jpg" medium="image" type="image/jpeg" fileSize="64757" width="1200" height="630">
+        <media:description type="plain">Vorschaubild Mein Bag: Schriftzug Mein Bag, daneben Golfschläger nach Länge aufgereiht, eine Lücke pink markiert, dazu ein Golfball</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Reisekarte: Meine Geschichten von Passau bis Kamakura</title>
+      <link>https://torsten-fink.de/tools/reisekarte.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/tools/reisekarte.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Tools</category>
+      <description>Alle Reisegeschichten von Torsten Fink auf einer Karte, von Passau bis Singapur. Punkt antippen, dann geht es direkt zur Geschichte.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/tools/reisekarte.html"><img src="https://torsten-fink.de/assets/images/tools/og-reisekarte.jpg" width="600" alt="Vorschaubild Reisekarte: Schriftzug Reisekarte, daneben eine Landkarte von Europa bis Japan mit leuchtenden goldenen Punkten an den Orten der Geschichten"></a></p>
+<p>Alle Reisegeschichten von Torsten Fink auf einer Karte, von Passau bis Singapur. Punkt antippen, dann geht es direkt zur Geschichte.</p>
+<p><a href="https://torsten-fink.de/tools/reisekarte.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/tools/og-reisekarte.jpg" medium="image" type="image/jpeg" fileSize="71475" width="1200" height="630">
+        <media:description type="plain">Vorschaubild Reisekarte: Schriftzug Reisekarte, daneben eine Landkarte von Europa bis Japan mit leuchtenden goldenen Punkten an den Orten der Geschichten</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Länderkarte: Bereiste Länder markieren und als Bild speichern</title>
+      <link>https://torsten-fink.de/tools/meine-karte.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/tools/meine-karte.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Tools</category>
+      <description>Weltkarte zum Ausmalen: Länder antippen, in denen du warst, Zahl sehen und die Karte als Bild speichern. Ohne Anmeldung, alles bleibt in deinem Browser.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/tools/meine-karte.html"><img src="https://torsten-fink.de/assets/images/tools/og-meine-karte.jpg" width="600" alt="Vorschaubild Länderkarte: Schriftzug Meine Karte, daneben eine Weltkarte mit golden markierten Ländern"></a></p>
+<p>Weltkarte zum Ausmalen: Länder antippen, in denen du warst, Zahl sehen und die Karte als Bild speichern. Ohne Anmeldung, alles bleibt in deinem Browser.</p>
+<p><a href="https://torsten-fink.de/tools/meine-karte.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/tools/og-meine-karte.jpg" medium="image" type="image/jpeg" fileSize="63929" width="1200" height="630">
+        <media:description type="plain">Vorschaubild Länderkarte: Schriftzug Meine Karte, daneben eine Weltkarte mit golden markierten Ländern</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Golf-Physik: Flugbahn-Rechner mit Smash Factor und Spin-Loft</title>
+      <link>https://torsten-fink.de/tools/golf-physik.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/tools/golf-physik.html</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Tools</category>
+      <description>Golf-Physik zum Ausprobieren: Der Flugbahn-Rechner zeigt, wie weit ein Drive bei welchem Abflug und Spin fliegt. Geeicht an TrackMan-Daten, Werte in km/h.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/tools/golf-physik.html"><img src="https://torsten-fink.de/assets/images/tools/og-golf-physik.jpg" width="600" alt="Vorschaubild Golf-Physik: Schriftzug Golf-Physik, daneben ein Golfball am Abschlag und drei leuchtende Flugbahnen"></a></p>
+<p>Golf-Physik zum Ausprobieren: Der Flugbahn-Rechner zeigt, wie weit ein Drive bei welchem Abflug und Spin fliegt. Geeicht an TrackMan-Daten, Werte in km/h.</p>
+<p><a href="https://torsten-fink.de/tools/golf-physik.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/tools/og-golf-physik.jpg" medium="image" type="image/jpeg" fileSize="65949" width="1200" height="630">
+        <media:description type="plain">Vorschaubild Golf-Physik: Schriftzug Golf-Physik, daneben ein Golfball am Abschlag und drei leuchtende Flugbahnen</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Tai Chi in Hongkong: Zeitlupe zwischen Hochhäusern</title>
+      <link>https://torsten-fink.de/guides/hongkong-tai-chi.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/guides/hongkong-tai-chi.html</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Reise-Wissen</category>
+      <description>Tai Chi in Hongkongs Parks: wie alt es wirklich ist und was Studien sagen. Dazu eine Übung aus Central und drei weitere zum Ausprobieren.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/guides/hongkong-tai-chi.html"><img src="https://torsten-fink.de/assets/images/guides/og-hongkong-tai-chi.jpg" width="600" alt="Vorschaubild Tai Chi in Hongkong: Schriftzug, daneben zwei Frauen beim Tai Chi unter einem Betondach"></a></p>
+<p>Tai Chi in Hongkongs Parks: wie alt es wirklich ist und was Studien sagen. Dazu eine Übung aus Central und drei weitere zum Ausprobieren.</p>
+<p><a href="https://torsten-fink.de/guides/hongkong-tai-chi.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/guides/og-hongkong-tai-chi.jpg" medium="image" type="image/jpeg" fileSize="85550" width="1200" height="630">
+        <media:description type="plain">Vorschaubild Tai Chi in Hongkong: Schriftzug, daneben zwei Frauen beim Tai Chi unter einem Betondach</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Tokio zu Fuß: 8 Bahnhöfe, an denen Sightseeing direkt beginnt</title>
+      <link>https://torsten-fink.de/guides/tokio-bahnhoefe-zu-fuss.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/guides/tokio-bahnhoefe-zu-fuss.html</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Reise-Wissen</category>
+      <description>Acht Bahnhöfe in Tokio, an denen die Sehenswürdigkeiten zu Fuß warten: Gehzeiten aus offiziellen Quellen, Karte und eigene Fotos von Shibuya bis Asakusa.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/guides/tokio-bahnhoefe-zu-fuss.html"><img src="https://torsten-fink.de/assets/images/guides/og-tokio-bahnhoefe.jpg" width="600" alt="Fotomontage, mit KI erstellt: ein grüner Zug vor der Fassade von Tower Records, daneben der Schriftzug „Aussteigen, loslaufen.“"></a></p>
+<p>Acht Bahnhöfe in Tokio, an denen die Sehenswürdigkeiten zu Fuß warten: Gehzeiten aus offiziellen Quellen, Karte und eigene Fotos von Shibuya bis Asakusa.</p>
+<p><a href="https://torsten-fink.de/guides/tokio-bahnhoefe-zu-fuss.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/guides/og-tokio-bahnhoefe.jpg" medium="image" type="image/jpeg" fileSize="126814" width="1200" height="630">
+        <media:description type="plain">Fotomontage, mit KI erstellt: ein grüner Zug vor der Fassade von Tower Records, daneben der Schriftzug „Aussteigen, loslaufen.“</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Verbeugen in Japan: Eshaku, Keirei, Saikeirei und Dogeza</title>
+      <link>https://torsten-fink.de/guides/japan-verbeugung-ojigi.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/guides/japan-verbeugung-ojigi.html</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Reise-Wissen</category>
+      <description>Wie tief verbeugt man sich in Japan? Die vier Formen Eshaku, Keirei, Saikeirei und Dogeza mit Winkeln, Anlässen und passenden Sätzen, belegt und bebildert.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/guides/japan-verbeugung-ojigi.html"><img src="https://torsten-fink.de/assets/images/guides/og-japan-verbeugung.jpg" width="600" alt="Fotomontage, teilweise mit KI erstellt: Schriftzug Verbeugen in Japan, daneben vier Figuren in Anzügen bei Eshaku, Keirei, Saikeirei und Dogeza"></a></p>
+<p>Wie tief verbeugt man sich in Japan? Die vier Formen Eshaku, Keirei, Saikeirei und Dogeza mit Winkeln, Anlässen und passenden Sätzen, belegt und bebildert.</p>
+<p><a href="https://torsten-fink.de/guides/japan-verbeugung-ojigi.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/guides/og-japan-verbeugung.jpg" medium="image" type="image/jpeg" fileSize="48906" width="1200" height="630">
+        <media:description type="plain">Fotomontage, teilweise mit KI erstellt: Schriftzug Verbeugen in Japan, daneben vier Figuren in Anzügen bei Eshaku, Keirei, Saikeirei und Dogeza</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Stableford-Rechner: Punkte pro Loch mit Vorgabe berechnen</title>
+      <link>https://torsten-fink.de/tools/stableford-rechner.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/tools/stableford-rechner.html</guid>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Tools</category>
+      <description>Stableford-Punkte berechnen: Playing Handicap nach WHS, Vorgabeschläge pro Loch nach Stroke Index, Netto- und Bruttopunkte. Jeder Schritt sichtbar.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/tools/stableford-rechner.html"><img src="https://torsten-fink.de/assets/images/tools/og-stableford-rechner.jpg" width="600" alt="Vorschaubild Stableford-Rechner: Schriftzug Stableford-Rechner, daneben Golfball und Fahne auf dem Grün mit drei Sternen, darunter die Punkteskala"></a></p>
+<p>Stableford-Punkte berechnen: Playing Handicap nach WHS, Vorgabeschläge pro Loch nach Stroke Index, Netto- und Bruttopunkte. Jeder Schritt sichtbar.</p>
+<p><a href="https://torsten-fink.de/tools/stableford-rechner.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/tools/og-stableford-rechner.jpg" medium="image" type="image/jpeg" fileSize="75510" width="1200" height="630">
+        <media:description type="plain">Vorschaubild Stableford-Rechner: Schriftzug Stableford-Rechner, daneben Golfball und Fahne auf dem Grün mit drei Sternen, darunter die Punkteskala</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Jetlag-Rechner: Zeitverschiebung und Anpassungsplan für Fernreisen</title>
+      <link>https://torsten-fink.de/tools/jetlag-rechner.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/tools/jetlag-rechner.html</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Tools</category>
+      <description>Kostenloser Jetlag-Rechner: Zeitzonen-Unterschied berechnen und einen Tag-für-Tag-Anpassungsplan für die Reise nach Tokio, Hongkong, Singapur und mehr erhalten.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/tools/jetlag-rechner.html"><img src="https://torsten-fink.de/assets/images/tools/og-jetlag-rechner.jpg" width="600" alt="Vorschaubild Jetlag-Rechner: Schriftzug Jetlag-Rechner, daneben eine Uhr halb Tag, halb Nacht und ein Flugzeug mit Flugroute"></a></p>
+<p>Kostenloser Jetlag-Rechner: Zeitzonen-Unterschied berechnen und einen Tag-für-Tag-Anpassungsplan für die Reise nach Tokio, Hongkong, Singapur und mehr erhalten.</p>
+<p><a href="https://torsten-fink.de/tools/jetlag-rechner.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/tools/og-jetlag-rechner.jpg" medium="image" type="image/jpeg" fileSize="71809" width="1200" height="630">
+        <media:description type="plain">Vorschaubild Jetlag-Rechner: Schriftzug Jetlag-Rechner, daneben eine Uhr halb Tag, halb Nacht und ein Flugzeug mit Flugroute</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Golfplatz Herzogenaurach: Zwischen drei Streifen und einer Raubkatze</title>
+      <link>https://torsten-fink.de/stories/herzogenaurach.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/herzogenaurach.html</guid>
+      <pubDate>Fri, 14 Aug 2026 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Golf</category>
+      <description>Mein Heimatclub in Herzogenaurach: wo ich mit Pro Stewart das Golfen lernte, die Craig Miller Golfschule und die jahrzehntelange Fehde zwischen Adidas und Puma.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/herzogenaurach.html"><img src="https://torsten-fink.de/assets/images/stories/herzogenaurach-sonnenuntergang-800.jpg" width="600" alt="Golfbag auf einem Trolley auf dem Rasen in Herzogenaurach, dahinter der Sonnenuntergang"></a></p>
+<p>Mein Heimatclub in Herzogenaurach: wo ich mit Pro Stewart das Golfen lernte, die Craig Miller Golfschule und die jahrzehntelange Fehde zwischen Adidas und Puma.</p>
+<p><a href="https://torsten-fink.de/stories/herzogenaurach.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/herzogenaurach-sonnenuntergang-800.jpg" medium="image" type="image/jpeg" fileSize="98542" width="800" height="486">
+        <media:description type="plain">Golfbag auf einem Trolley auf dem Rasen in Herzogenaurach, dahinter der Sonnenuntergang</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Handicap-Rechner Golf: Handicap berechnen (WHS, DGV, 9 Loch)</title>
+      <link>https://torsten-fink.de/tools/handicap-rechner.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/tools/handicap-rechner.html</guid>
+      <pubDate>Mon, 03 Aug 2026 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Tools</category>
+      <description>Golf-Handicap kostenlos online berechnen: Handicap-Index und Course Handicap nach WHS und DGV-Regeln, 9-Loch-Runden inklusive. Ohne Anmeldung.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/tools/handicap-rechner.html"><img src="https://torsten-fink.de/assets/images/tools/og-handicap-rechner.jpg" width="600" alt="Vorschaubild Handicap-Rechner: Schriftzug Handicap-Rechner, daneben eine Scorecard mit Bleistift und Golfball, Formel für das Course Handicap"></a></p>
+<p>Golf-Handicap kostenlos online berechnen: Handicap-Index und Course Handicap nach WHS und DGV-Regeln, 9-Loch-Runden inklusive. Ohne Anmeldung.</p>
+<p><a href="https://torsten-fink.de/tools/handicap-rechner.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/tools/og-handicap-rechner.jpg" medium="image" type="image/jpeg" fileSize="82035" width="1200" height="630">
+        <media:description type="plain">Vorschaubild Handicap-Rechner: Schriftzug Handicap-Rechner, daneben eine Scorecard mit Bleistift und Golfball, Formel für das Course Handicap</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Passau: Am Dreiflüsseeck, wo Inn und Ilz in die Donau fließen</title>
+      <link>https://torsten-fink.de/stories/passau.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/passau.html</guid>
+      <pubDate>Sun, 17 May 2026 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Geschichten</category>
+      <description>Passau liegt an der Donau, am Dreiflüsseeck münden Inn und Ilz. Dazu die Domorgel im Dom St. Stephan, die Veste Oberhaus, Hochwassermarken von 1845 bis 2013.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/passau.html"><img src="https://torsten-fink.de/assets/images/stories/passau-innkai-schaiblingsturm-800.jpg" width="600" alt="Innkai in Passau mit dem weißen Schaiblingsturm und bunten Häuserfronten, die sich im Inn spiegeln"></a></p>
+<p>Passau liegt an der Donau, am Dreiflüsseeck münden Inn und Ilz. Dazu die Domorgel im Dom St. Stephan, die Veste Oberhaus, Hochwassermarken von 1845 bis 2013.</p>
+<p><a href="https://torsten-fink.de/stories/passau.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/passau-innkai-schaiblingsturm-800.jpg" medium="image" type="image/jpeg" fileSize="77592" width="800" height="450">
+        <media:description type="plain">Innkai in Passau mit dem weißen Schaiblingsturm und bunten Häuserfronten, die sich im Inn spiegeln</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Bad Heilbrunn: Ein Kompass, der immer auf Wasser zeigt</title>
+      <link>https://torsten-fink.de/stories/bad-heilbrunn.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/bad-heilbrunn.html</guid>
+      <pubDate>Sun, 10 May 2026 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Geschichten</category>
+      <description>Zehn Tage Bad Heilbrunn in Oberbayern: Wandern, genießen, kurieren, mit Tegernsee, Starnberger See, Walchensee und König Ludwig II. vor der Haustür.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/bad-heilbrunn.html"><img src="https://torsten-fink.de/assets/images/stories/heilbrunn-alpenblick-800.jpg" width="600" alt="Frühlingswiese bei Bad Heilbrunn mit kahlen und grünen Bäumen im warmen Licht, am Horizont die Alpenkette"></a></p>
+<p>Zehn Tage Bad Heilbrunn in Oberbayern: Wandern, genießen, kurieren, mit Tegernsee, Starnberger See, Walchensee und König Ludwig II. vor der Haustür.</p>
+<p><a href="https://torsten-fink.de/stories/bad-heilbrunn.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/heilbrunn-alpenblick-800.jpg" medium="image" type="image/jpeg" fileSize="141024" width="800" height="600">
+        <media:description type="plain">Frühlingswiese bei Bad Heilbrunn mit kahlen und grünen Bäumen im warmen Licht, am Horizont die Alpenkette</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Beldibi: Türkisfarbenes Wasser &amp; Russische Geschichten</title>
+      <link>https://torsten-fink.de/stories/beldibi.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/beldibi.html</guid>
+      <pubDate>Sun, 12 Apr 2026 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Geschichten</category>
+      <description>Beldibi an der Türkischen Riviera bei Kemer: kleines Hotel, Kieselstrand, türkisfarbenes Wasser, Wandern im Taurus, Russen und Ukrainer am selben Strand.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/beldibi.html"><img src="https://torsten-fink.de/assets/images/stories/beldibi-meer-800.jpg" width="600" alt="Türkisfarbenes Meer mit Wellen am Kieselstrand von Beldibi, dahinter eine bewaldete Landzunge"></a></p>
+<p>Beldibi an der Türkischen Riviera bei Kemer: kleines Hotel, Kieselstrand, türkisfarbenes Wasser, Wandern im Taurus, Russen und Ukrainer am selben Strand.</p>
+<p><a href="https://torsten-fink.de/stories/beldibi.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/beldibi-meer-800.jpg" medium="image" type="image/jpeg" fileSize="206948" width="800" height="1067">
+        <media:description type="plain">Türkisfarbenes Meer mit Wellen am Kieselstrand von Beldibi, dahinter eine bewaldete Landzunge</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Locarno &amp; Ascona: Das Tessin im Entschleunigungsmodus</title>
+      <link>https://torsten-fink.de/stories/ascona.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/ascona.html</guid>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Geschichten</category>
+      <description>Locarno und Ascona am Lago Maggiore: Piazza Grande, Aussteigerberg Monte Verità, Ponte dei Salti im Verzascatal und Golf mit Bergblick.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/ascona.html"><img src="https://torsten-fink.de/assets/images/stories/ascona-seepromenade-800.jpg" width="600" alt="Seepromenade von Ascona am Lago Maggiore mit farbigen Häusern und dem Glockenturm der Chiesa dei Santi Pietro e Paolo"></a></p>
+<p>Locarno und Ascona am Lago Maggiore: Piazza Grande, Aussteigerberg Monte Verità, Ponte dei Salti im Verzascatal und Golf mit Bergblick.</p>
+<p><a href="https://torsten-fink.de/stories/ascona.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/ascona-seepromenade-800.jpg" medium="image" type="image/jpeg" fileSize="144366" width="800" height="600">
+        <media:description type="plain">Seepromenade von Ascona am Lago Maggiore mit farbigen Häusern und dem Glockenturm der Chiesa dei Santi Pietro e Paolo</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Istanbul: Andere Städte haben Stadtteile, Istanbul hat Erdteile</title>
+      <link>https://torsten-fink.de/stories/istanbul.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/istanbul.html</guid>
+      <pubDate>Mon, 25 Sep 2023 00:00:00 +0200</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Geschichten</category>
+      <description>Istanbul nach 33 Jahren: Blaue Moschee, Levent, elf Metrolinien, Street Art in Beyoğlu und Sonnenuntergang an der Haliç-Metrobrücke über dem Goldenen Horn.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/istanbul.html"><img src="https://torsten-fink.de/assets/images/stories/istanbul-halic-bruecke-abend-800.jpg" width="600" alt="Haliç-Brücke über das Goldene Horn in Istanbul im Abendlicht"></a></p>
+<p>Istanbul nach 33 Jahren: Blaue Moschee, Levent, elf Metrolinien, Street Art in Beyoğlu und Sonnenuntergang an der Haliç-Metrobrücke über dem Goldenen Horn.</p>
+<p><a href="https://torsten-fink.de/stories/istanbul.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/istanbul-halic-bruecke-abend-800.jpg" medium="image" type="image/jpeg" fileSize="117238" width="800" height="450">
+        <media:description type="plain">Haliç-Brücke über das Goldene Horn in Istanbul im Abendlicht</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Hongkong: Meinen Platz am Rand gebe ich nicht mehr her</title>
+      <link>https://torsten-fink.de/stories/hongkong.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/hongkong.html</guid>
+      <pubDate>Tue, 05 Feb 2019 00:00:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Geschichten</category>
+      <description>Hongkong zum Chinesischen Neujahr: Parade vor den Chungking Mansions, gebogene Eckhäuser, 431 Stufen zu den Zehntausend Buddhas und Baden in der Repulse Bay.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/hongkong.html"><img src="https://torsten-fink.de/assets/images/stories/hongkong-skyline-central-800.jpg" width="600" alt="Skyline von Central auf Hong Kong Island mit dem International Finance Centre und dem Riesenrad, vom Victoria Harbour aus"></a></p>
+<p>Hongkong zum Chinesischen Neujahr: Parade vor den Chungking Mansions, gebogene Eckhäuser, 431 Stufen zu den Zehntausend Buddhas und Baden in der Repulse Bay.</p>
+<p><a href="https://torsten-fink.de/stories/hongkong.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/hongkong-skyline-central-800.jpg" medium="image" type="image/jpeg" fileSize="70509" width="800" height="533">
+        <media:description type="plain">Skyline von Central auf Hong Kong Island mit dem International Finance Centre und dem Riesenrad, vom Victoria Harbour aus</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Kamakura: Wo die Shogun surften?</title>
+      <link>https://torsten-fink.de/stories/kamakura.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/kamakura.html</guid>
+      <pubDate>Wed, 15 Mar 2017 00:00:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Geschichten</category>
+      <description>Kamakura, eine Stunde von Tokio: Hauptstadt des ersten Shogunats, der Große Buddha von Kōtoku-in, Enoshima und Surfen, wo Japans Surfkultur begann.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/kamakura.html"><img src="https://torsten-fink.de/assets/images/stories/kamakura-daibutsu-800.jpg" width="600" alt="Der Große Buddha von Kamakura (Kōtoku-in), davor eine Gruppe Frauen in Kimono"></a></p>
+<p>Kamakura, eine Stunde von Tokio: Hauptstadt des ersten Shogunats, der Große Buddha von Kōtoku-in, Enoshima und Surfen, wo Japans Surfkultur begann.</p>
+<p><a href="https://torsten-fink.de/stories/kamakura.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/kamakura-daibutsu-800.jpg" medium="image" type="image/jpeg" fileSize="104571" width="800" height="450">
+        <media:description type="plain">Der Große Buddha von Kamakura (Kōtoku-in), davor eine Gruppe Frauen in Kimono</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Tokio: Alle kannten die Schritte, nur ich nicht</title>
+      <link>https://torsten-fink.de/stories/tokio.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/tokio.html</guid>
+      <pubDate>Wed, 15 Mar 2017 00:00:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Geschichten</category>
+      <description>Tokio im März 2017: Shinjuku, Akihabara, Meiji-jingū, Sensō-ji, Kaiserpalast, Tokyo Tower und Skytree. Eigene Fotos, Fakten mit Quellen.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/tokio.html"><img src="https://torsten-fink.de/assets/images/stories/tokio-harajuku-800.jpg" width="600" alt="Verspiegelter Eingang des Tokyu Plaza Omotesando in Harajuku, davor viele Menschen an der Kreuzung"></a></p>
+<p>Tokio im März 2017: Shinjuku, Akihabara, Meiji-jingū, Sensō-ji, Kaiserpalast, Tokyo Tower und Skytree. Eigene Fotos, Fakten mit Quellen.</p>
+<p><a href="https://torsten-fink.de/stories/tokio.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/tokio-harajuku-800.jpg" medium="image" type="image/jpeg" fileSize="108014" width="800" height="450">
+        <media:description type="plain">Verspiegelter Eingang des Tokyu Plaza Omotesando in Harajuku, davor viele Menschen an der Kreuzung</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Singapur: Einmal hoch und runter im SG50-Jahr</title>
+      <link>https://torsten-fink.de/stories/singapur.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/singapur.html</guid>
+      <pubDate>Fri, 20 Feb 2015 00:00:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Geschichten</category>
+      <description>Einmal hoch und runter. Marina Bay, Gardens by the Bay, Chinatown, Little India, Night Safari. Singapur 2015, SG50.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/singapur.html"><img src="https://torsten-fink.de/assets/images/stories/Marina_Bay-800.jpeg" width="600" alt="Marina Bay Sands mit dem SkyPark auf den drei Türmen, durch tropisches Grün gesehen"></a></p>
+<p>Einmal hoch und runter. Marina Bay, Gardens by the Bay, Chinatown, Little India, Night Safari. Singapur 2015, SG50.</p>
+<p><a href="https://torsten-fink.de/stories/singapur.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/Marina_Bay-800.jpeg" medium="image" type="image/jpeg" fileSize="205918" width="800" height="800">
+        <media:description type="plain">Marina Bay Sands mit dem SkyPark auf den drei Türmen, durch tropisches Grün gesehen</media:description>
+      </media:content>
+    </item>
+  </channel>
+</rss>
