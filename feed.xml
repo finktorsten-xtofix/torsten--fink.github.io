@@ -6,7 +6,7 @@
     <description>Hier melde ich neue Reisegeschichten mit eigenen Fotos. Dazu kommen Reise-Wissen mit Quellen und Neues von den Golf-Rechnern.</description>
     <language>de-de</language>
     <copyright>© Torsten Fink. Alle Rechte vorbehalten.</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 12:25:05 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:30:00 +0100</lastBuildDate>
     <atom:link href="https://torsten-fink.de/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://torsten-fink.de/assets/images/brand/feed-144.png</url>
@@ -15,6 +15,46 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Architektur &amp; Himmel: Das Spiegeltor von Harajuku</title>
+      <link>https://torsten-fink.de/notizen.html#bild-2027-01</link>
+      <guid isPermaLink="true">https://torsten-fink.de/notizen.html#bild-2027-01</guid>
+      <pubDate>Thu, 31 Dec 2026 12:30:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Bild des Monats</category>
+      <description>Der Eingang des Tokyu Plaza in Harajuku ist ein Tunnel aus Spiegeln. Eine Rolltreppe führt hindurch, und über ihr steht alles noch einmal: die Stufen, die Leute, dazwischen ein paar helle Flecken Himmel.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/notizen.html#bild-2027-01"><img src="https://torsten-fink.de/assets/images/stories/tokio-harajuku-800.jpg" width="600" alt="Verspiegelter Eingang des Tokyu Plaza Omotesando in Harajuku, davor viele Menschen an der Kreuzung"></a></p>
+<p>Der Eingang des Tokyu Plaza in Harajuku ist ein Tunnel aus Spiegeln. Eine Rolltreppe führt hindurch, und über ihr steht alles noch einmal: die Stufen, die Leute, dazwischen ein paar helle Flecken Himmel.</p>
+<p>Entworfen hat das Haus Hiroshi Nakamura mit seinem Büro NAP, fertig war es 2012. Früher standen hier die Central Apartments, in den Sechzigern und Siebzigern ein Symbol der Jugendkultur. Auch die hatten eine Spiegelfassade, daran erinnert der Eingang.</p>
+<p>Seit April 2024 heißt das Gebäude Tokyu Plaza Omotesando „Omokado“. Schräg gegenüber steht seitdem der Neubau „Harakado“. Kado ist das japanische Wort für Ecke.</p>
+<p><a href="https://torsten-fink.de/notizen.html#bild-2027-01">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/tokio-harajuku-800.jpg" medium="image" type="image/jpeg" fileSize="108014" width="800" height="450">
+        <media:description type="plain">Verspiegelter Eingang des Tokyu Plaza Omotesando in Harajuku, davor viele Menschen an der Kreuzung</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>Kamera auf Reisen: Erst die Zeitzone, dann die Uhrzeit</title>
+      <link>https://torsten-fink.de/notizen.html#kamera-zeitzone</link>
+      <guid isPermaLink="true">https://torsten-fink.de/notizen.html#kamera-zeitzone</guid>
+      <pubDate>Thu, 31 Dec 2026 12:25:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Fototechnik</category>
+      <description>Das Titelbild meiner Startseite zeigt Tower Records in Shibuya, aufgenommen am 5. März 2017 um 12:34 Uhr. Die Uhr meiner Nikon D5300 lief auf Ortszeit, die Zeitzone stand noch auf +01:00, also auf Deutschland. Rechnet ein Programm beides zusammen, kommt 20:34 Uhr in Tokio heraus. Auf dem Foto ist heller Tag.</description>
+      <content:encoded><![CDATA[<p>Das Titelbild meiner Startseite zeigt Tower Records in Shibuya, aufgenommen am 5. März 2017 um 12:34 Uhr. Die Uhr meiner Nikon D5300 lief auf Ortszeit, die Zeitzone stand noch auf +01:00, also auf Deutschland. Rechnet ein Programm beides zusammen, kommt 20:34 Uhr in Tokio heraus. Auf dem Foto ist heller Tag.</p>
+<p>Bei der D5300 steht beides im Systemmenü unter „Zeitzone und Datum“. Stellst du dort die Zeitzone um, springt die Uhr laut Handbuch von allein mit. Nach Japan sind das im Winter acht Stunden, während der deutschen Sommerzeit sieben.</p>
+<p><a href="https://torsten-fink.de/notizen.html#kamera-zeitzone">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Jetlag-Rechner: Tabelle jetzt mit 13 Zielen</title>
+      <link>https://torsten-fink.de/tools/jetlag-rechner.html</link>
+      <guid isPermaLink="false">https://torsten-fink.de/notizen.html#jetlag-13-ziele</guid>
+      <pubDate>Thu, 31 Dec 2026 12:20:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Tools</category>
+      <description>Die Tabelle zur Zeitverschiebung ab Deutschland zeigt seit dem 23. Dezember 2026 alle 13 Ziele aus dem Rechner. Darunter beantworte ich drei Fragen, zum Beispiel wie lange der Jetlag nach einem Flug nach Japan dauert.</description>
+      <content:encoded><![CDATA[<p>Die Tabelle zur Zeitverschiebung ab Deutschland zeigt seit dem 23. Dezember 2026 alle 13 Ziele aus dem Rechner. Darunter beantworte ich drei Fragen, zum Beispiel wie lange der Jetlag nach einem Flug nach Japan dauert.</p>
+<p><a href="https://torsten-fink.de/tools/jetlag-rechner.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>Mein Bag: Schlägerdistanzen eintragen und Lücken finden</title>
       <link>https://torsten-fink.de/tools/schlaegerdistanzen.html</link>
