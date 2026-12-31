@@ -6,7 +6,7 @@
     <description>Hier melde ich neue Reisegeschichten mit eigenen Fotos. Dazu kommen Reise-Wissen mit Quellen und Neues von den Golf-Rechnern.</description>
     <language>de-de</language>
     <copyright>© Torsten Fink. Alle Rechte vorbehalten.</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 13:01:24 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0100</lastBuildDate>
     <atom:link href="https://torsten-fink.de/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://torsten-fink.de/assets/images/brand/feed-144.png</url>
@@ -15,6 +15,21 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>München 2026: Zwischen Frauenkirche und U-Bahnhof</title>
+      <link>https://torsten-fink.de/stories/muenchen.html</link>
+      <guid isPermaLink="true">https://torsten-fink.de/stories/muenchen.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0100</pubDate>
+      <dc:creator>Torsten Fink</dc:creator>
+      <category>Geschichten</category>
+      <description>München 2026 in Fotos: Marienplatz, Frauenkirche, U-Bahnhöfe, Nymphenburg im Oktober. Dazu Glockenspiel, Türme mit Preisen, Stand Dezember 2026.</description>
+      <content:encoded><![CDATA[<p><a href="https://torsten-fink.de/stories/muenchen.html"><img src="https://torsten-fink.de/assets/images/stories/muenchen-marienplatz-800.jpg" width="600" alt="Neues Rathaus am Marienplatz in München mit Turm im Winterlicht, links dahinter die zwei Türme der Frauenkirche"></a></p>
+<p>München 2026 in Fotos: Marienplatz, Frauenkirche, U-Bahnhöfe, Nymphenburg im Oktober. Dazu Glockenspiel, Türme mit Preisen, Stand Dezember 2026.</p>
+<p><a href="https://torsten-fink.de/stories/muenchen.html">Auf torsten-fink.de öffnen</a></p>]]></content:encoded>
+      <media:content url="https://torsten-fink.de/assets/images/stories/muenchen-marienplatz-800.jpg" medium="image" type="image/jpeg" fileSize="101379" width="800" height="600">
+        <media:description type="plain">Neues Rathaus am Marienplatz in München mit Turm im Winterlicht, links dahinter die zwei Türme der Frauenkirche</media:description>
+      </media:content>
+    </item>
     <item>
       <title>Architektur &amp; Himmel: Das Spiegeltor von Harajuku</title>
       <link>https://torsten-fink.de/notizen.html#bild-2027-01</link>

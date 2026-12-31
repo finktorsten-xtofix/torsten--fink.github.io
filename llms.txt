@@ -2,10 +2,11 @@
 
 > Persönliche Website von Torsten Fink, Reisefotograf und Reiseautor aus Fürth (Bayern): Reisegeschichten mit eigenen Fotos, Reise-Tipps mit Quellen, Golf.
 > Schwerpunkte: Tokio, Kamakura & Enoshima, Hongkong, Tessin (Locarno/Ascona), Türkische Riviera (Beldibi).
-> Inhalte: neun Reisegeschichten, eine Golf-Story, drei Ratgeber mit Quellen (Tokio zu Fuß, Verbeugen in Japan, Tai Chi in Hongkong), fünf kostenlose Rechner (Golf-Handicap nach WHS, auch auf Englisch, Stableford, Golf-Physik, Mein Bag, Jetlag), dazu eine Reisekarte und eine Länderkarte zum Ausmalen.
+> Inhalte: zehn Reisegeschichten, eine Golf-Story, drei Ratgeber mit Quellen (Tokio zu Fuß, Verbeugen in Japan, Tai Chi in Hongkong), fünf kostenlose Rechner (Golf-Handicap nach WHS, auch auf Englisch, Stableford, Golf-Physik, Mein Bag, Jetlag), dazu eine Reisekarte und eine Länderkarte zum Ausmalen.
 > Sprache: Deutsch. Alle Fotografien und Texte © Torsten Fink.
 
 ## Geschichten
+- [München 2026: Zwischen Frauenkirche und U-Bahnhof](https://torsten-fink.de/stories/muenchen.html): Oberbayern, Juni bis Dezember 2026, Aussichtstürme der Altstadt mit Stufen und Preisen (Stand Dezember 2026)
 - [Passau: Am Dreiflüsseeck, wo Inn und Ilz in die Donau fließen](https://torsten-fink.de/stories/passau.html): Niederbayern, Mai 2026
 - [Bad Heilbrunn: Ein Kompass, der immer auf Wasser zeigt](https://torsten-fink.de/stories/bad-heilbrunn.html): Oberbayern, April/Mai 2026
 - [Istanbul: Andere Städte haben Stadtteile, Istanbul hat Erdteile](https://torsten-fink.de/stories/istanbul.html): Türkei, September 2023

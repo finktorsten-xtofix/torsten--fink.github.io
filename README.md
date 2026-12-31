@@ -3,12 +3,13 @@
 **Live:** [https://torsten-fink.de](https://torsten-fink.de)
 
 Persönliche Website von **Torsten Fink** — Reiseerzähler, Fotograf und Golfer aus Fürth.
-Neun Reisegeschichten zwischen Kamakura und Bad Heilbrunn, dazu eine Golf-Story vom Heimatclub, erzählt in eigenem Ton und bebildert mit eigenen Fotografien.
+Zehn Reisegeschichten zwischen Kamakura und Bad Heilbrunn, dazu eine Golf-Story vom Heimatclub, erzählt in eigenem Ton und bebildert mit eigenen Fotografien.
 
 ## Geschichten
 
 | Jahr | Geschichte |
 |---|---|
+| 2026 | [München 2026: Zwischen Frauenkirche und U-Bahnhof](https://torsten-fink.de/stories/muenchen.html) |
 | 2026 | [Passau: Am Dreiflüsseeck, wo Inn und Ilz in die Donau fließen](https://torsten-fink.de/stories/passau.html) |
 | 2026 | [Bad Heilbrunn: Ein Kompass, der immer auf Wasser zeigt](https://torsten-fink.de/stories/bad-heilbrunn.html) |
 | 2026 | [Beldibi: Türkisfarbenes Wasser & Russische Geschichten](https://torsten-fink.de/stories/beldibi.html) |
@@ -68,7 +69,7 @@ Neun Reisegeschichten zwischen Kamakura und Bad Heilbrunn, dazu eine Golf-Story 
 
 ```
 ├── index.html            Startseite
-├── stories/              Neun Reisegeschichten + eine Golf-Story (Herzogenaurach)
+├── stories/              Zehn Reisegeschichten + eine Golf-Story (Herzogenaurach)
 ├── guides/               Reise-Wissen: Tokio zu Fuß, Verbeugen in Japan, Tai Chi in Hongkong
 ├── offline.html          Übersicht der offline gespeicherten Golf-Rechner (noindex, Startseite der installierten App)
 ├── sw.js                 Service Worker des Offline-Modus (nur nach Klick auf „Offline speichern“)
