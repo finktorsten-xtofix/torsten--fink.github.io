@@ -93,7 +93,8 @@
       "itemListElement":[
         {"@type":"ListItem","position":1,"item":{"@type":"Article","headline":"Tokio zu Fuß: 8 Bahnhöfe, an denen Sightseeing direkt beginnt","url":"https://torsten-fink.de/guides/tokio-bahnhoefe-zu-fuss.html","datePublished":"2026-10-19T00:00:00+02:00","description":"Acht Bahnhöfe in Tokio mit Gehzeiten aus offiziellen Quellen, Karte und eigenen Fotos.","inLanguage":"de","author":{"@id":"https://torsten-fink.de/#person"}}},
         {"@type":"ListItem","position":2,"item":{"@type":"Article","headline":"Verbeugen in Japan: Eshaku, Keirei, Saikeirei und Dogeza","url":"https://torsten-fink.de/guides/japan-verbeugung-ojigi.html","datePublished":"2026-10-19T00:00:00+02:00","description":"Die vier Verbeugungsformen in Japan mit Winkeln, Anlässen und passenden Sätzen.","inLanguage":"de","author":{"@id":"https://torsten-fink.de/#person"}}},
-        {"@type":"ListItem","position":3,"item":{"@type":"Article","headline":"Tai Chi in Hongkong: Zeitlupe zwischen Hochhäusern","url":"https://torsten-fink.de/guides/hongkong-tai-chi.html","datePublished":"2026-10-23T00:00:00+02:00","description":"Was Tai Chi ist und was es bringt. Eine Übung direkt aus Hongkong, drei weitere optional.","inLanguage":"de","author":{"@id":"https://torsten-fink.de/#person"}}}
+        {"@type":"ListItem","position":3,"item":{"@type":"Article","headline":"Tai Chi in Hongkong: Zeitlupe zwischen Hochhäusern","url":"https://torsten-fink.de/guides/hongkong-tai-chi.html","datePublished":"2026-10-23T00:00:00+02:00","description":"Was Tai Chi ist und was es bringt. Eine Übung direkt aus Hongkong, drei weitere optional.","inLanguage":"de","author":{"@id":"https://torsten-fink.de/#person"}}},
+        {"@type":"ListItem","position":4,"item":{"@type":"Blog","name":"Notizen: Bild des Monats und kurze Beobachtungen unterwegs","url":"https://torsten-fink.de/notizen.html","datePublished":"2026-12-31T00:00:00+01:00","description":"Kurze Notizen von Torsten Fink: das Spiegeltor von Harajuku als Bild des Monats, die Zeitzone in der Kamera und Neues vom Jetlag-Rechner.","inLanguage":"de","author":{"@id":"https://torsten-fink.de/#person"}}}
       ]
     },
     {
@@ -318,6 +319,7 @@ blockquote footer{font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;te
 .wissen-lede{color:var(--paper-dim);max-width:58ch;margin:-6px 0 34px}
 .guide-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--night-2);text-decoration:none;transition:background .3s,border-color .3s}
 .guide-card+.guide-card{margin-top:20px}
+.notizen-card{margin-top:clamp(14px,2vw,20px)}.guide-card.notizen-card h3{font-weight:700;font-size:clamp(1.05rem,2vw,1.5rem);line-height:1.25}.notizen-card img{aspect-ratio:16/9}
 .guide-card:hover{background:rgba(255,92,138,.06);border-color:rgba(255,92,138,.4)}
 .guide-card .gimg{overflow:hidden}.guide-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
 .guide-card:hover img{transform:scale(1.04)}
@@ -609,9 +611,17 @@ footer{border-top:1px solid var(--line);padding:60px clamp(20px,6vw,80px) 44px;b
       </span>
     </a>
     </div>
+    <a class="guide-card notizen-card reveal" href="notizen.html">
+      <span class="gimg"><picture><source type="image/webp" srcset="assets/images/stories/tokio-harajuku-800.webp 800w, assets/images/stories/tokio-harajuku-1200.webp 1200w, assets/images/stories/tokio-harajuku.webp 1600w" sizes="(max-width: 900px) 89vw, 560px"><img src="assets/images/stories/tokio-harajuku.jpg" srcset="assets/images/stories/tokio-harajuku-800.jpg 800w, assets/images/stories/tokio-harajuku-1200.jpg 1200w, assets/images/stories/tokio-harajuku.jpg 1600w" sizes="(max-width: 900px) 89vw, 560px" width="1600" height="899" alt="Verspiegelter Eingang des Tokyu Plaza Omotesando in Harajuku, davor viele Menschen an der Kreuzung" loading="lazy"></picture></span>
+      <span class="gtxt">
+        <span class="tag">Notizen · Bild des Monats</span>
+        <h3>Notizen: Bild des Monats und kurze Beobachtungen unterwegs</h3>
+        <p>Das Spiegeltor von Harajuku und die Zeitzone in der Kamera.</p>
+        <span class="go">Zu den Notizen →</span>
+      </span>
+    </a>
   </div>
 </section>
-
 <section id="golf" class="golf">
   <div class="wrap golf-grid">
     <div class="reveal">

@@ -33,6 +33,12 @@ Neun Reisegeschichten zwischen Kamakura und Bad Heilbrunn, dazu eine Golf-Story 
 | [Verbeugen in Japan](https://torsten-fink.de/guides/japan-verbeugung-ojigi.html) | Eshaku, Keirei, Saikeirei, Dogeza mit Winkeln, Anlässen und Beispielsätzen. Grafik selbst gesetzt, Figuren sind Fotos von Torsten (keine KI). |
 | [Tai Chi in Hongkong](https://torsten-fink.de/guides/hongkong-tai-chi.html) | Herkunft, belegte Wirkung und die Schwert-Finger-Übung in vier Phasen, dazu optional Wolkenhände, Goldener Hahn und Einfache Peitsche. Grafiken selbst gezeichnet (keine KI), Fotos von Torsten (Aberdeen 2015, Central 2019, mit Erlaubnis). |
 
+## Notizen
+
+| Seite | Beschreibung |
+|---|---|
+| [Notizen: Bild des Monats und kurze Beobachtungen unterwegs](https://torsten-fink.de/notizen.html) | Bild des Monats, Fototechnik und Neues von den Rechnern auf einer Seite. Jede Notiz hat eine eigene `id` als Sprungziel und einen Eintrag in `feed.xml`. Schema Blog + BlogPosting + BreadcrumbList. |
+
 ## Tools
 
 | Tool | Beschreibung |
@@ -75,6 +81,7 @@ Neun Reisegeschichten zwischen Kamakura und Bad Heilbrunn, dazu eine Golf-Story 
 │   └── images/           Optimierte Fotos (Startseite, stories/, guides/, tools/)
 ├── impressum.html        § 5 DDG
 ├── datenschutz.html      DSGVO
+├── notizen.html          Bild des Monats und kurze Notizen
 ├── feed.xml              RSS-Feed
 ├── sitemap.xml · robots.txt · llms.txt · 404.html · CNAME
 ```
